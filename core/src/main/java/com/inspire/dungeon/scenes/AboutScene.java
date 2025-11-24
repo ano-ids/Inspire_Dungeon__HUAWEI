@@ -1,9 +1,9 @@
 /*
  * Inspire-Dungeon
- * Copyright (C) 2012-2015 Oleg Dolya
+ * Copyright (C) 2012-2025
  *
  * Inspire-Dungeon
- * Copyright (C) 2014-2021 Evan Debenham
+ *  *
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -101,9 +101,9 @@ public class AboutScene extends PixelScene {
 		CreditsBlock tians = new CreditsBlock(true, TIANS_COLOR,
 				"Inspire-Dungeon",
 				new ItemSprite( ItemSpriteSheet.CARBON_STEEL ),
-				"Developed by: _Tianscar_\nBased on Inspire-Dungeon's open source\n" +
+				"Developed by: _Tianscar&serggray_\nBased on Inspire-Dungeon's open source\n" +
 						"Inspired by Cocoa's ARranged Inspire-Dungeon",
-				"cbpd.tianscar.com",
+				"cbpd.tianscar.com || www.anoids.ru",
 				"https://cbpd.tianscar.com");
 		if (landscape()){
 			tians.setRect((w - fullWidth)/2f - 6, 6, 120, 0);
@@ -137,7 +137,7 @@ public class AboutScene extends PixelScene {
 		CreditsBlock shpx = new CreditsBlock(true, Window.SHPX_COLOR,
 				"Inspire-Dungeon",
 				Icons.SHPX.get(),
-				"Developed by: _Evan Debenham_\nBased on Inspire-Dungeon's open source",
+				"Developed by: _Evan Debenham & Sergey Seriy_\nBased on Inspire-Dungeon's open source",
 				"ShatteredPixel.com",
 				shpxLink);
 		if (landscape()){

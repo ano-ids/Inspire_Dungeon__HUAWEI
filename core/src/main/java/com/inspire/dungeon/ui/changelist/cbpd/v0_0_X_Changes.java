@@ -1,9 +1,9 @@
 /*
  * Inspire-Dungeon
- * Copyright (C) 2012-2015 Oleg Dolya
+ * Copyright (C) 2012-2025
  *
  * Inspire-Dungeon
- * Copyright (C) 2014-2021 Evan Debenham
+ *  *
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -179,8 +179,8 @@ public class v0_0_X_Changes {
 
 		changes.addButton(new ChangeButton(Icons.get(Icons.NEWS), "游戏新闻界面实装！",
 				"_现在游戏新闻界面会显示碳化的像素地牢的游戏新闻了！_\n\n" +
-						"这个功能会从cbpd.tianscar.com拉来博客文章，然后在游戏中显示。它还会在有新文章时通知玩家。\n\n" +
-						"感谢Evan的Atom订阅代码和Hexo博客框架！我以后会尽量保持游戏新闻的更新的！"));
+						"这个功能会从cbpd.tianscar.com & www.anoids.ru拉来博客文章，然后在游戏中显示。它还会在有新文章时通知玩家。\n\n" +
+						"感谢Evan&Sergey的Atom订阅代码和Hexo博客框架！我以后会尽量保持游戏新闻的更新的！"));
 
 		changes.addButton( new ChangeButton(Icons.get(Icons.AUDIO), "新的BGM！",
 				"_所有场景的都有BGM了！_\n\n" +

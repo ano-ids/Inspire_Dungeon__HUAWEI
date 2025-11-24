@@ -1,9 +1,9 @@
 /*
  * Inspire-Dungeon
- * Copyright (C) 2012-2015 Oleg Dolya
+ * Copyright (C) 2012-2025
  *
  * Inspire-Dungeon
- * Copyright (C) 2014-2021 Evan Debenham
+ *  *
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -55,7 +55,7 @@ public class AndroidLauncher extends Activity {
 			TextView text = new TextView(this);
 			text.setText("Inspire-Dungeon cannot start because some of its code is missing!\n\n" +
 					"This usually happens when the Google Play version of the game is installed from somewhere outside of Google Play.\n\n" +
-					"If you're unsure of how to fix this, please email the developer (tianscar@protonmail.com), and include this error message:\n\n" +
+					"If you're unsure of how to fix this, please email the developer (tianscar@protonmail.com & serggray@mail.ru), and include this error message:\n\n" +
 					e.getMessage());
 			text.setTextSize(16);
 			text.setTextColor(0xFFFFFFFF);
