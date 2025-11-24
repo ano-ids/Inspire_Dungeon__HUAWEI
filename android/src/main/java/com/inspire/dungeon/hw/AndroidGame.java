@@ -2,7 +2,7 @@
  * Inspire-Dungeon
  *  * Copyright (C) 2012-2025
  *
- * Inspire-Dungeon
+ *  Inspire-Dungeon
  *  *
  *
  * This program is free software: you can redistribute it and/or modify
