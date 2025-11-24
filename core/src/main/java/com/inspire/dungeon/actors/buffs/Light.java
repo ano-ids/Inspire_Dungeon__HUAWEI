@@ -1,6 +1,6 @@
 /*
  * Inspire-Dungeon
- * Copyright (C) 2012-2025
+ *  * Copyright (C) 2012-2025
  *
  * Inspire-Dungeon
  *  * 
