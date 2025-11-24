@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"obchod s aplikáciami"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Najprv vyjadrite súhlas s podmienkami služby %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Najprv sa prihláste.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Na použitie tejto aplikácie sa musí nainštalovať %1$s. Stiahnuť teraz?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Históriu nákupov nemožno skontrolovať (chyba %s). Kontaktujte zákaznícku linku.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Táto aplikácia nebola zakúpená pomocou tohto účtu (%s). Kúpte si aplikáciu alebo sa prepnite na iný účet."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Nekúpili ste si túto aplikáciu. Najprv si ju kúpte, prosím."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Chyba siete. Skontrolujte pripojenie na internet a skúste znova."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Najprv si nainštalujte najnovšiu verziu služby AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Žiadne pripojenie na internet. Skontrolujte pripojenie na internet a skúste znova."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Prihláste sa pod svojím HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Nepodarilo sa skontrolovať históriu nákupu, chybový kód: %s. Kontaktujte zákaznícky servis AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Presiahli (%s) ste maximálny počet zariadení, ktoré sa môžu používať s touto aplikáciou. Prepnite sa na iné HUAWEI ID a vykonajte nákup znova."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Dosiahli ste limit zariadení pre túto aplikáciu. Skúste to znova pomocou iného účtu."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Nepodarilo sa skontrolovať históriu nákupu. Skúste znova, prosím."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Kontroluje sa história nákupu… Čakajte, prosím."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Zakúpiť"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Inštalovať"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Prihlásiť sa"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Ukončiť"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

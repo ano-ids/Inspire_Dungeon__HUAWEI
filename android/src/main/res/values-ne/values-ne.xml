@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"एप स्टोर"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"कृपया पहिले सेवाका %s सर्तहरूमा सहमति जनाउनुहोस् ।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">कृपया पहिले लग इन गर्नुहोस् ।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"यो एप प्रयोग गर्नका लागि %1$s स्थापना गर्न आवश्यक हुन्छ । अहिले डाउनलोड गर्ने हो ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">खरिद इतिहास जाँच गर्न असक्षम (त्रुटि %s) । ग्राहक सेवामा सम्पर्क गर्नुहोस् ।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"यो एपलाई यो खाता (%s) प्रयोग गरी खरिद गरिएन । एप खरिद गर्नुहोस् वा अर्को खातामा स्विच गर्नुहोस् ।"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"तपाईंले यो एप खरीद गर्नुभएको छैन। कृपया त्यसलाई पहिले खरीद गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"सञ्जाल त्रुटि। कृपया आफ्नो इन्टरनेट जडान जाच्नुहोस् र पुन: प्रयास गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"कृपया पहिले AppGallery को नवीनतम संस्करण स्थापना गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"इन्टरनेट जडान छैन। कृपया आफ्नो इन्टरनेट जडान जाच्नुहोस् र पुन: प्रयास गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"कृपया आफ्नो HUAWEI ID मार्फत लग इन गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"खरीद इतिहास जाँच्न असफल भयो, त्रुटि कोड: %s. कृपया AppGallery ग्राहक सेवामा सम्पर्क गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"तपाईंले (%s) यस एपसँग प्रयोग गर्न सकिने यन्त्रहरूको अधिकतम सङ्ख्या नाघ्नुभएको छ। कृपया अर्को HUAWEI IDमा स्विच गर्नुहोस् र फेरि खरीद गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"तपाईंले यो एपको लागि यन्त्र सीमा नाघ्नुभएको छ । कृपया भिन्न खाताबाट फेरि प्रयास गर्नुहोस् ।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"खरीद इतिहास जाँच्न असफल भयो। कृपया पुन: प्रयास गर्नुहोस्।"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"खरीद इतिहास जाँच्दैछ... कृपया प्रतीक्षा गर्नुहोस्।"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"खरीद गर्नुहोस्"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ठीक छ</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ठीक छ"</string>
+    <string name="drm_dialog_text_install" priority="LT">"स्थापना गर्नुहोस्"</string>
+    <string name="drm_dialog_text_login" priority="LT">"लग इन गर्नुहोस्"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ठीक छ"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"नकार्नुहोस्"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ठीक छ"</string>
+</resources>

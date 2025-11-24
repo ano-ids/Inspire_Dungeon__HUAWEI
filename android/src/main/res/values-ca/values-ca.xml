@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"La botiga d\'aplicacions"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Primer heu d\'acceptar les condicions de servei de %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Primer heu d\'iniciar la sessió.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s ha d\'estar instal·lada per poder utilitzar aquesta aplicació. La voleu baixar ara?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">No es pot consultar l\'historial de compres (error %s). Poseu-vos en contacte amb el servei d\'atenció al client.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Aquesta aplicació no s\'ha comprat utilitzant aquest compte (%s). Compreu l\'aplicació o canvieu a un altre compte."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"No heu comprat aquesta aplicació. Primer, compreu-la."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Error de xarxa. Comproveu la connexió a Internet i torneu-ho a provar."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Primer, instal·leu la darrera versió d\'AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"No hi ha connexió a Internet. Comproveu la connexió a Internet i torneu-ho a provar."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Inicieu la sessió amb l\'ID de HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"No s\'ha pogut comprovar l\'historial de compra, codi d\'error: %s. Poseu-vos en contacte amb el servei d\'atenció al client d\'AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Heu (%s) excedit el nombre màxim de dispositius que es poden usar amb aquesta aplicació. Canvieu a un altre ID de HUAWEI i torneu-la a comprar."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Heu arribat al límit de dispositius per a aquesta aplicació. Torneu-ho a provar amb un altre compte."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"No s\'ha pogut comprovar l\'historial de compra. Torneu a provar-ho."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Comprovant l\'historial de compra... Espereu."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Comprar"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">D\'acord</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"D\'acord"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instal·lar"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Iniciar la sessió"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"D\'acord"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Sortir"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"D\'acord"</string>
+</resources>

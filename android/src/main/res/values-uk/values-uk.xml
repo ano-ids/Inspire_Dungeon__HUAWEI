@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Магазин додатків"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Спершу погодьтеся з умовами обслуговування додатка \"%s\"."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Спершу ввійдіть.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Для користування цим додатком треба встановити %1$s. Завантажити зараз?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Не вдалося перевірити історію покупок (помилка %s). Зверніться в службу підтримки.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Ви не придбали цей додаток через цей обліковий запис (%s). Придбайте додаток або переключіться на інший обліковий запис."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Ви не придбали цей додаток. Спершу придбайте його."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Помилка мережі. Перевірте з’єднання з Інтернетом і спробуйте знову."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Спершу встановіть останню версію AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Немає підключення до Інтернету. Перевірте з’єднання з Інтернетом і спробуйте знову."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Увійдіть за допомогою вашого Ідентифікатора HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Не вдалося перевірити історію покупок, код помилки: %s. Зверніться в службу підтримки клієнтів AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Ви (%s) перевищили максимальну кількість пристроїв, які можна використовувати з цим додатком. Будь ласка, переключіться на інший Ідентифікатор HUAWEI і придбайте додаток знову."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Використовується максимальна кількість пристроїв для цього додатка. Спробуйте ввійти в інший обліковий запис."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Не вдалося перевірити історію покупок. Повторіть спробу."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Перевірка історії покупок... Зачекайте."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Придбати"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Установити"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Увійти"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Вийти"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ОК"</string>
+</resources>

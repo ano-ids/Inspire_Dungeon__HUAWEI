@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Programėlių parduotuvė"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Pirmiausia reikia sutikti su „%s“ paslaugų teikimo sąlygomis."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Pirmiausia prisijunkite.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Norint naudoti šią programėlę, reikia įdiegti „%1$s“. Ar atsisiųsti dabar?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Nepavyksta patikrinti pirkimo istorijos (%s klaida). Susisiekite su klientų aptarnavimo tarnyba.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Ši programėlė įsigyta ne per šią paskyrą (%s). Įsigykite programėlę arba persijunkite į kitą paskyrą."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Jūs dar nenusipirkote šios programėlės. Pirmiau ją nusipirkite."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Tinklo klaida. Patikrinkite interneto ryšį ir bandykite dar kartą."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Pirmiausia įdiekite naujausią „AppGallery“ versiją."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Nėra interneto ryšio. Patikrinkite interneto ryšį ir bandykite dar kartą."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Prisijunkite su savo HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Nepavyko patikrinti pirkimo retrospektyvos. Klaidos kodas: %s. Susisiekite su „AppGallery“ klientų aptarnavimo tarnyba."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Jūs (%s) viršijote maksimalų skaičių įrenginių, kuriuos galima naudoti su šia programėle. Persijunkite į kitą HUAWEI ID ir nusipirkite vėl."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Pasiekėte šiai programėlei nustatytą įrenginių limitą. Pasirinkite kitą paskyrą ir bandykite vėl."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Nepavyko patikrinti pirkimo retrospektyvos. Bandykite dar kartą."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Tikrinama pirkimo retrospektyva… Prašome palaukti."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Pirkti"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">GERAI</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Gerai"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Įdiegti"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Prisijungti"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Gerai"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Išeiti"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"Gerai"</string>
+</resources>

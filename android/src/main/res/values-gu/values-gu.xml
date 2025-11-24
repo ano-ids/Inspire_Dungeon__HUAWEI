@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"એપ્લિકેશન સ્ટોર"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"કૃપા કરીને પહેલા %sની સેવાની શરતો સાથે સંમત થાઓ."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">કૃપા કરીને પહેલા લૉગ ઇન કરો.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"આ એપ્લિકેશનનો ઉપયોગ કરવા માટે %1$s ઇન્સ્ટોલ કરવાની જરૂર છે. હમણાં ડાઉનલોડ કરીએ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ખરીદીનો ઇતિહાસ તપાસવામાં નિષ્ફળતા મળી (ભૂલ %s). ગ્રાહક સેવાનો સંપર્ક કરો.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"આ એપ્લિકેશન આ એકાઉન્ટનો ઉપયોગ કરીને ખરીદવામાં આવી નહોતી (%s). એપ્લિકેશનની ખરીદી કરો અથવા બીજા એકાઉન્ટ પર સ્વિચ કરો."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"તમે આ એપ ખરીદી નથી. કૃપા કરી પહેલાં તેને ખરીદો."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"નેટવર્ક ભૂલ. કૃપા કરી તમારૂ ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયત્ન કરો."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"કૄપયા પહેલાં AppGallery ની નવીનતમ સંસ્કરણ ઇન્સ્ટોલ કરો."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"કોઈ ઇન્ટરનેટ કનેક્શન નથી. કૃપા કરી તમારૂ ઇન્ટરનેટ કનેક્શન તપાસો અને ફરી પ્રયત્ન કરો."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"કૃપા કરીને તમારા HUAWEI ID સાથે લૉગ ઇન કરો."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"ખરીદીનો ઇતિહાસ તપાસવામાં નિષ્ફળ ગયા, ભૂલ કોડ: %s. કૃપા કરીને AppGallery ગ્રાહક સેવાનો સંપર્ક કરો."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"તમે (%s) આ એપ સાથે ઉપયોગમાં લઇ શકાય તેવા ઉપકરણોની મહત્તમ સંખ્યા પાર કરી ચુક્યા છો. કૃપા કરીને અન્ય HUAWEI ID પર સ્વિચ કરો અને ફરીથી ખરીદો."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"તમે આ એપ્લિકેશન માટેની ઉપકરણ મર્યાદા પર પહોંચી ગયા છો. કૃપા કરીને એક અલગ એકાઉન્ટ સાથે ફરીથી પ્રયાસ કરો."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"ખરીદીનો ઇતિહાસ તપાસવામાં નિષ્ફળ ગયા. કૃપા કરી ફરી પ્રયત્ન કરો."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"ખરીદીનો ઇતિહાસ તપાસી રહ્યું છે... કૃપા કરી રાહ જુઓ."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"ખરીદો"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ઑકે</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ઑકે"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ઇન્સ્ટોલ કરો"</string>
+    <string name="drm_dialog_text_login" priority="translator">"લૉગ ઇન કરો"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ઑકે"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"છોડી ને જતા રહો"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ઑકે"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ایپ سٹور"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"براہ کرم پہلے %s سروسز کی شرائط سے متفق ہوں۔"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">براہ کرم پہلے لاگ ان کریں۔</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"اس ایپ کو استعمال کرنے کے لیے %1$s کو انسٹال کرنے کی ضرورت ہے۔ ابھی ڈاؤن لوڈ کریں؟"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">خریداری کی سرگزشت کی پڑتال کرنے سے قاصر (نقص %s)۔ کسٹمر سروس سے رابطہ کریں۔</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"یہ ایپ اس اکاؤنٹ (%s) کا استعمال کرکے نہیں خریدی گئی تھی۔ ایپ خریدیں یا دیگر اکاؤنٹ پر سوئچ کریں۔"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"آپ ‎نے یہ ایپ نہیں خریدی ہے۔ براہ کرم پہلے اسے خریدیں۔"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"نیٹ ورک کی خرابی۔ براہ کرم اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"براہ کرم پہلے AppGallery کا تازہ ترین ورژن انسٹال کریں۔"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"انٹرنیٹ کنکشن نہیں ہے۔ براہ کرم اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"براہ کرم اپنی HUAWEI ID کے ساتھ لاگ ان کریں۔"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"خریداری کی ہسٹری چیک کرنے میں ناکام ہو گیا، خرابی کا کوڈ: %s۔ براہ کرم AppGallery کسٹمر سروس سے رابطہ کریں۔"</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"آپ ‎(\u202a%s\u202c)‎ اس ایپ کے ساتھ استعمال کی جا سکنے والی ڈیوائسز کی زیادہ سے زیادہ تعداد کو پہنچ گئے ہیں۔ براہ کرم دیگر HUAWEI ID میں سوئچ کریں اور دوبارہ خریدیں۔"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"آپ اس ایپ کیلئے ڈیوائس کی حد کو پہنچ چکے ہیں۔ براہ کرم کسی اور اکاؤنٹ کے ساتھ دوبارہ کوشش کریں۔"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"خریداری کی ہسٹری چیک کرنے میں ناکام ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"خریداری کی ہسٹری چیک کر رہا ہے… براہ کرم انتظار کریں۔"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"خریدیں"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ٹھیک ہے</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ٹھیک ہے"</string>
+    <string name="drm_dialog_text_install" priority="LT">"انسٹال کریں"</string>
+    <string name="drm_dialog_text_login" priority="LT">"لاگ ان کریں"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ٹھیک ہے"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"چھوڑیں"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"اوکے"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"appstore"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"使用前，請先同意「%s」服務條款"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">請先登入。</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"此應用程式依賴於 %1$s，請下載最新版本。"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">無法檢查購買記錄，錯誤碼：（%s），請聯絡客戶服務。</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"目前帳戶（%s）未購買此應用程式。您需購買此應用程式或切換至有購買記錄的帳戶後方可使用。"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"未購買本應用程式，請購買後使用。"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"網絡錯誤，請檢查網絡後重試。"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"請先安裝最新版本華為應用程式市場"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"未連線網絡，請檢查網絡後重試。"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"請先登入華為帳戶"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"無法檢查購買記錄，錯誤碼：（%s），請聯絡華為應用程式市場客戶服務。"</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"目前帳戶（%s）中，使用本應用程式的裝置數量已超出上限，請切換帳戶後重新購買。"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"目前帳戶下，使用本應用程式的裝置數量已達上限，請切換帳戶後重新購買。"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"無法檢查購買記錄，請重試。"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"正在檢查購買記錄…"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"購買"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">確定</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"知道了"</string>
+    <string name="drm_dialog_text_install" priority="LT">"安裝"</string>
+    <string name="drm_dialog_text_login" priority="LT">"登入"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"同意"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"退出"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"重試"</string>
+</resources>

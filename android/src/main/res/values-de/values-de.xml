@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"der App-Store"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Stimmen Sie zuerst den %s – Servicebestimmungen zu."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Melden Sie sich zuerst an.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Zur Nutzung dieser App muss %1$s installiert werden. Jetzt herunterladen?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Überprüfen der Käufe nicht möglich (Fehler %s). Kontaktieren Sie den Kundenservice.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Diese App wurde nicht über dieses Konto gekauft (%s). Kaufen Sie die App oder wechseln Sie das Konto."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Sie haben diese App nicht gekauft. Bitte zuerst kaufen."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Netzwerkfehler. Überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installieren Sie zuerst die neueste Version von AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Keine Internetverbindung. Überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Melden Sie sich mit Ihrer HUAWEI ID an."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Prüfen des Kaufverlaufs fehlgeschlagen, Fehlercode: %s. Bitte wenden Sie sich an den AppGallery-Kundendienst."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Sie (%s) haben die maximale Anzahl an Geräten, die mit dieser App verwendet werden können, überschritten. Wechseln Sie zu einer anderen HUAWEI ID und kaufen Sie die App erneut."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Sie haben das Gerätelimit für diese App erreicht. Versuchen Sie es mit einem anderen Konto erneut."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Prüfen des Kaufverlaufs fehlgeschlagen. Bitte versuchen Sie es erneut."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Kaufverlauf prüfen ... Bitte warten."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Kaufen"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Ok"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installieren"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Anmelden"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Ok"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Beenden"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

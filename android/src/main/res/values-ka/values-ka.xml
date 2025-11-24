@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"აპების მაღაზია"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ჯერ დაეთანხმეთ %s-ის მომსახურების პირობებს."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ჯერ შედით სისტემაში.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ამ აპის გამოსაყენებლად საჭიროა დააინსტალიროთ %1$s. ჩამოვტვირთოთ ახლა?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">შესყიდვის ისტორიის შემოწმება შეუძლებელია (შეცდომა %s). დაუკავშირდით კლიენტთა მომსახურებას.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ეს აპი ამ ანგარიშის გამოყენებით არ იქნა შეძენილი (%s). შეიძინეთ აპი ან გადართეთ სხვა ანგარიშზე."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"თქვენ არ შეგიძენიათ ეს აპი. გთხოვთ ჯერ შეიძინეთ იგი."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"ქსელის შეცდომა. გთხოვთ შეამოწმეთ ინტერნეტთან კავშირი და სცადეთ ხელახლა."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"გთხოვთ ჯერ დააინსტალირეთ AppGallery-ის უახლესი ვერსია."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"ინტერნეტთან კავშირი არ არის. გთხოვთ შეამოწმეთ ინტერნეტთან კავშირი და სცადეთ ხელახლა."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"გთხოვთ შედით თქვენი HUAWEI ID-თი."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"შეძენის ისტორიის შემოწმება ვერ მოხერხდა, შეცდომის კოდი: %s. გთხოვთ დაუკავშირდით AppGallery-ის კლიენტთა მომსახურეობას."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"თქვენ (%s) გადააჭარბეთ მოწყობილობათა მაქსიმალურ რაოდენობას, რომელიც ამ აპთან შეიძლება იყოს გამოყენებული. გთხოვთ გადართეთ სხვა HUAWEI ID-ზე და ხელახლა შეიძინეთ."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"თქვენ მიაღწიეთ ამ აპისთვის მოწყობილობათა ლიმიტს. სცადეთ ხელახლა სხვა ანგარიშით."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"შეძენის ისტორიის შემოწმება ვერ მოხერხდა. გთხოვთ კიდევ სცადეთ."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"შეძენის ისტორიის შემოწმება... გთხოვთ დაელოდეთ."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"შეძენა"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">კარგი</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"დაინსტალირება"</string>
+    <string name="drm_dialog_text_login" priority="LT">"შესვლა"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"გამოსვლა"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

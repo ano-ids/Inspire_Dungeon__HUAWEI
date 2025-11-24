@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Қолданба дүкені"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Алдымен %s қызмет көрсету шарттарымен келісіңіз."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Алдымен кіріңіз.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Осы қолданбаны пайдалану үшін %1$s орнатылуы керек. Қазір жүктеп алу керек пе?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Сатып алулар тарихын тексеру мүмкін емес (%s қатесі). Тұтынушыларға қызмет көрсету орталығына хабарласыңыз.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Бұл қолданба осы тіркелгімен (%s) сатып алынбаған. Қолданбаны сатып алыңыз немесе басқа тіркелгіге ауыстырыңыз."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Бұл қолданбаны сатып алмағансыз. Алдымен оны сатып алыңыз."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Желі қатесі. Интернет байланысын тексеріп, әрекетті қайталаңыз."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Алдымен AppGallery қолданбасының соңғы нұсқасын орнатыңыз."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Интернет байланысы жоқ. Интернет байланысын тексеріп, әрекетті қайталаңыз."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"HUAWEI ID арқылы кіріңіз."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Сатып алулар тарихы тексерілмеді, қате коды: %s. AppGallery тұтынушыларды қолдау қызметіне хабарласыңыз."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Сіз (%s) осы қолданбамен бірге пайдалануға болатын құрылғылардың ең көп санынан астыңыз. Басқа HUAWEI ID ішіне кіріп, қайтадан сатып алыңыз."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Сіз осы қолданбаның құрылғы лимитіне жеттіңіз. Басқа тіркелгімен әрекетті қайталаңыз."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Сатып алулар тарихы тексерілмеді. Әрекетті қайталаңыз."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Сатып алулар тарихы тексерілуде… Күтіңіз."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Сатып алу"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Орнату"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Кіру"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Шығу"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

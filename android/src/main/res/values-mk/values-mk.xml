@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Продавницата за апликации"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Прво согласете се со условите за користење на %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Прво најавете се.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s треба да биде инсталирана за да ја користите оваа апликација. Да се преземе сега?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Не може да се провери историјата на купувања (грешка %s). Контактирајте со службата за корисници.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Оваа апликација не била купена со користење на оваа сметка (%s). Купете ја апликацијата или префрлете се на другата сметка."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Вие ја немате купено оваа апликација. Прво купете ја."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Грешка на мрежата. Проверете го поврзувањето на интернет и обидете се повторно."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Инсталирајте ја најновата верзија од AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Нема поврзување на интернет. Проверете го поврзувањето на интернет и обидете се повторно."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Најавете се со Идентитетот на HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Проверката на историјата на купувања не успеа. Идентификатор на грешката: %s. Контактирајте со службата за корисници на AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Вие (%s) го надминавте максималниот број на уреди што можат да се користат со оваа апликација. Префрлете се на друг Идентитет на HUAWEI и купете ја повторно."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Го достигнавте ограничувањето за уреди за оваа апликација. Обидете се повторно со друга сметка."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Проверката на историјата на купувања не успеа. Обидете се повторно."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Се проверува историјата на купувања… Почекајте."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Купи"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ОК</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ОК"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Инсталирај"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Најави се"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ОК"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Излези"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ОК"</string>
+</resources>

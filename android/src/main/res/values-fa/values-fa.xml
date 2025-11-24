@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"فروشگاه برنامه"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"لطفاً ابتدا با شرایط استفاده از خدمات %s موافقت کنید."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">لطفاً ابتدا وارد سیستم شوید.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"برای استفاده از این برنامه باید %1$s را نصب کنید. اکنون دانلود شود؟"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">بررسی تاریخچۀ خرید مقدور نیست (خطای %s). با خدمات مشتریان تماس بگیرید.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"این برنامه با استفاده از این حساب (%s) خریداری نشده است. این برنامه را خریداری کنید یا به حساب دیگری جابجا شوید."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"شما این برنامه را خریداری نکرده‌اید. لطفاً ابتدا آن را خریداری کنید."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"خطا در شبکه. لطفاً اتصال اينترنت خود را بررسی کرده و دوباره امتحان کنید."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"لطفاً ابتدا آخرين نسخۀ AppGallery را نصب کنيد."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"اتصال اينترنت برقرار نیست. لطفاً اتصال اينترنت خود را بررسی کرده و دوباره امتحان کنید."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"لطفاً با شناسۀ HUAWEI خود وارد سیستم شوید."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"بررسی تاریخچۀ خرید انجام نشد، کد خطا: %s. لطفاً با خدمات مشتریان AppGallery تماس بگیرید."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"شما (\u202a%s\u202c) از حداکثر تعداد دستگاه‌هایی که می‌توانند با این برنامه استفاده شوند فراتر رفته‌اید. لطفاً به یک شناسۀ HUAWEI دیگر جابجا شوید و دوباره خریداری کنید."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"شما حداکثر تعداد دستگاه‌ها را در این برنامه استفاده کرده‌اید. لطفاً دوباره با یک حساب دیگر امتحان کنید."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"بررسی تاریخچۀ خرید انجام نشد. لطفاً دوباره امتحان کنید."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"در حال بررسی تاریخچۀ خرید... لطفاً صبر کنید."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"خرید"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">تأييد</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"تأييد"</string>
+    <string name="drm_dialog_text_install" priority="LT">"نصب"</string>
+    <string name="drm_dialog_text_login" priority="LT">"ورود به سیستم"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"تأييد"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"خروج"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"تأييد"</string>
+</resources>

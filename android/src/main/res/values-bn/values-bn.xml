@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"অ্যাপ স্টোর"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"অনুগ্রহ করে প্রথমে %s সেবার শর্তাবলিতে সম্মত হন।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">অনুগ্রহ করে প্রথমে লগ ইন করুন।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"এই অ্যাপটি ব্যবহার করার জন্য %1$s ইনস্টল করতে হবে। এখনই ডাউনলোড করবেন?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ক্রয়ের ইতিহাস পরীক্ষা করা যাচ্ছে না (ত্রুটি %s)। গ্রাহক সেবায় যোগাযোগ করুন।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"এই অ্যাকাউন্ট (%s) ব্যবহার করে এই অ্যাপটি ক্রয় করা হয়নি। অ্যাপটি ক্রয় করুন অথবা অন্য অ্যাকাউন্টে সুইচ করুন।"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"আপনি এই অ্যাপটি ক্রয় করেননি। অনুগ্রহপূর্বক প্রথমে এটি ক্রয় করুন।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"নেটওয়ার্ক ত্রুটি। অনুগ্রহপূর্বক আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন এবং পুনরায় চেষ্টা করুন।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"অনুগ্রহপূর্বক প্রথমে AppGallery এর সাম্প্রতিক সংস্করণটি ইনস্টল করুন।"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"কোনো ইন্টারনেট সংযোগ নেই। অনুগ্রহপূর্বক আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন এবং পুনরায় চেষ্টা করুন।"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"অনুগ্রহপূর্বক আপনার HUAWEI ID-তে লগ ইন করুন।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"ক্রয়ের ইতিহাস চেক করতে ব্যর্থ, ত্রুটি কোড: %s। অনুগ্রহপূর্বক AppGallery গ্রাহক পরিষেবায় যোগাযোগ করুন।"</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"আপনি (%s) এই অ্যাপ দ্বারা ব্যবহার করা যেতে পারে এমন ডিভাইসের সর্বাধিক সংখ্যাকে অতিক্রম করেছেন। অনুগ্রহপূর্বক অন্য HUAWEI ID এ সুইচ করুন এবং আবার ক্রয় করুন।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"এই অ্যাপের ক্ষেত্রে আপনি ডিভাইসের সীমায় পৌঁছে গেছেন। অনুগ্রহ করে অন্য একটি অ্যাকাউন্ট দিয়ে আবার চেষ্টা করুন।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"ক্রয়ের ইতিহাস চেক করতে ব্যর্থ। অনুগ্রহপূর্বক আবার চেষ্টা করুন।"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"ক্রয়ের ইতিহাস চেক হচ্ছে... অনুগ্রহপূর্বক অপেক্ষা করুন।"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"ক্রয়"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ঠিক আছে</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ওকে"</string>
+    <string name="drm_dialog_text_install" priority="LT">"ইনস্টল করুন"</string>
+    <string name="drm_dialog_text_login" priority="LT">"লগ ইন করুন"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ওকে"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"প্রস্থান করুন"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ওকে"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Магазин приложений"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Сначала примите положения условий использования %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Сначала выполните вход в аккаунт.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s должен быть установлен для использования этого приложения. Загрузить?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Сбой проверки истории покупок (ошибка %s). Обратитесь в службу поддержки клиентов.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Это приложение не приобретено этим аккаунтом (%s). Купите это приложение или переключитесь на другой аккаунт."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Вы не купили это приложение. Сначала купите его."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Ошибка сети. Проверьте интернет-соединение и повторите попытку."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Сначала установите последнюю версию AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Нет интернет-соединения. Проверьте интернет-соединение и повторите попытку."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Выполните вход в аккаунт HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Сбой проверки истории покупок. Код ошибки: %s. Обратитесь в службу поддержки клиентов AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"У Вас (%s) превышено макс. число устройств, на которых может использоваться это приложение. Переключитесь на другой аккаунт HUAWEI и повторите покупку."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Достигнут лимит устройств для этого приложения. Повторите попытку, используя другой аккаунт."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Сбой проверки истории покупок. Повторите попытку."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Проверка истории покупок… Подождите."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Купить"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Установить"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Войти"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Выйти"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

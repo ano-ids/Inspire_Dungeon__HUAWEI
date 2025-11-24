@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"एप स्टोर"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"कृपाकए पहिने सेवाक %s शर्त सभ स्वीकार करू।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">कृपाकए पहिने लॉग इन करू।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"एहि एपक उपयोग करबाक लेल %1$s केँ इंस्टॉल करबाक होयत। एखन डाउनलोड करी?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">खरीदारीक इतिहास (त्रुटि %s) जाँचबा मे अक्षम। ग्राहक सेवा सँ संपर्क करू।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"एहि खाताक (%s) उपयोग कए ई एप किनल नहि गेल छल। एप किनू वा कोनो अन्य खाता पर स्विच करू।"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"अहाँ इ एप नहि किनने छी। कृपाकय पहिने एकरा किनू।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"नेटवर्कक त्रुटि। कृपाकय अपन इन्टरनेट जोडक जाँच करू आ पुन:प्रयास करू।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"कृपाकय पहिने AppGallery केर नवीनतम संस्करण स्थापित करू।"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"कोनो इंटरनेट सम्पर्क नहि। कृपाकय अपन इन्टरनेट जोडक जाँच करू आ पुन:प्रयास करू।"</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"कृपाकय अपन HUAWEI ID सँ लॉगइन करू।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"किनवाक इतिहास जचवामे असफल, त्रुटिक कोड: %s। कृपाकय AppGallery ग्राहक सेवा सँ संपर्क करू।"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"अहाँ (%s) एहि एप्लिकेशनक संग उपयोग कएल जा सकै वला उपकरणक अधिकतम संख्या पार क’ लेने छी। कृपाकय दोसर HUAWEI ID पर जाउ आ पुन: किनू।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"अहां एहि एप लेल डिवाइस सीमा धरि पहुँच गेलहुँ अछि। कृपाकए एकटा भिन्न खाता सँ प्रयास करू।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"किनवाक इतिहासक जाँच करवामे असफल। कृपाकय पुनः प्रयास करू।"</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"किनवाक इतिहासक जाँच करैत… कृपाकय प्रतिक्षा करू।"</string>
+    <string name="drm_dialog_text_buy" priority="translator">"किनू"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ठीक</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ठीक"</string>
+    <string name="drm_dialog_text_install" priority="translator">"स्थापित करू"</string>
+    <string name="drm_dialog_text_login" priority="translator">"लॉगइन करू"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ठीक"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"बाहर जाउ"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ठीक"</string>
+</resources>

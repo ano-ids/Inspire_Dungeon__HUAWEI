@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ហាងកម្មវិធី"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"សូមយល់ព្រមតាមលក្ខខណ្ឌសេវាកម្ម %s ជាមុនសិន។"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">សូមចុះឈ្មោះចូលជាមុនសិន។</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ត្រូវតែដំឡើង %1$s ដើម្បីប្រើកម្មវិធីនេះ។ ទាញយកឥឡូវនេះឬ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">មិនអាចពិនិត្យមើលប្រវត្តិនៃការទិញបានទេ (កំហុស %s)។ សូមទាក់ទងទៅសេវាកម្មអតិថិជន។</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"កម្មវិធីនេះមិនត្រូវបានទិញដោយប្រើគណនីនេះ (%s) ទេ។ ទិញកម្មវិធី ឬប្ដូរទៅគណនីផ្សេង។"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"អ្នក​មិនបាន​ទិញ​កម្មវិធីនេះ​ទេ។ សូម​ទិញ​វា​ជាមុនសិន។"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"កំហុស​បណ្ដាញ។ សូមពិនិត្យការភ្ជាប់អ៊ីនធឺណិតរបស់អ្នក ហើយ​ព្យាយាមម្ដងទៀត។"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"សូមដំឡើងកំណែចុងក្រោយបំផុតនៃ AppGallery ជាមុនសិន។"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"មិនមាន​ការ​ភ្ជាប់បណ្ដាញអ៊ីនធឺណិត។ សូមពិនិត្យការភ្ជាប់អ៊ីនធឺណិតរបស់អ្នក ហើយ​ព្យាយាមម្ដងទៀត។"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"សូមចូលក្នុងប្រព័ន្ធជាមួយ HUAWEI ID​​ របស់អ្នក។"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"បាន​បរាជ័យ​ក្នុង​ការពិនិត្យ​មើល​ប្រវត្តិ​ទិញ កូដកំហុស៖ %s. សូម​ទាក់ទង​ទៅកាន់​សេវាកម្ម​អតិថិជន​ AppGallery។"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"អ្នក (%s) បាន​លើស​ចំនួន​ឧបករណ៍​អតិបរមា​ដែល​អាច​ប្រើ​បាន​ជាមួយ​កម្មវិធីនេះ។ សូម​ប្ដូរ​ទៅ​ HUAWEI ID មួយ​ផ្សេងទៀត ហើយ​ទិញ​ម្ដងទៀត។"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"អ្នក​បាន​ឈានដល់​ដែនកំណត់​ឧបករណ៍​សម្រាប់​កម្មវិធី​នេះហើយ។ សូម​ព្យាយាម​ម្ដងទៀត​ដោយប្រើ​គណនីផ្សេង។"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"បាន​បរាជ័យ​ក្នុង​ការពិនិត្យ​មើល​ប្រវត្តិ​ទិញ។ សូមព្យាយាមម្តងទៀត។"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"កំពុងពិនិត្យមើល​ប្រវត្តិ​ទិញ… សូម​រង់ចាំ។"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"ទិញ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">យល់ព្រម</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"ដំឡើង"</string>
+    <string name="drm_dialog_text_login" priority="LT">"ចូលក្នុងប្រព័ន្ធ"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"ចាកចេញ"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

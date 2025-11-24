@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Magazinul de aplicații"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Confirmați mai întâi că sunteți de acord cu termenii serviciului %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Conectați-vă, mai întâi.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Pentru a utiliza această aplicație trebuie instalat %1$s. Descărcați acum?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Istoricul achizițiilor nu a putut fi verificat (eroare %s). Contactați serviciul pentru clienți.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Această aplicație nu a fost achiziționată utilizând acest cont (%s). Achiziționați aplicația sau comutați pe un alt cont."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Nu ați achiziționat această aplicație. Trebuie să o achiziționați mai întâi."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Eroare de rețea. Verificați conexiunea la internet și încercați din nou."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Instalați mai întâi cea mai recentă versiune AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Fără conexiune la internet. Verificați conexiunea la internet și încercați din nou."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Conectați-vă cu HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Istoricul achizițiilor nu a putut fi verificat, cod de eroare: %s. Contactați serviciul clienți AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"(%s) ați depășit numărul maxim de dispozitive care pot fi utilizate cu această aplicație. Comutați pe alt HUAWEI ID și achiziționați din nou."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Ați atins limita dispozitivului pentru această aplicație. Încercați din nou cu un alt cont."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Istoricul achizițiilor nu a putut fi verificat. Încercați din nou."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Se verifică istoricul achizițiilor... Așteptați."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Achiziționați"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instalare"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Conectare"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Ieșire"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

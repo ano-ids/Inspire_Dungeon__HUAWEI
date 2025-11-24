@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"lietotņu veikals"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Lūdzu, vispirms piekrītiet lietotnes %s pakalpojumu sniegšanas noteikumiem."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Lūdzu, vispirms piesakieties.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Lai izmantotu šo lietotni, ir jāinstalē %1$s. Vai lejupielādēt tūlīt?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Nevar pārbaudīt pirkumu vēsturi (kļūda %s). Sazinieties ar klientu apkalpošanas dienestu.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Šī lietotne netika iegādāta, izmantojot šo kontu (%s). Iegādājieties šo lietotni vai pārslēdzieties uz citu kontu."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Jūs neesat iegādājies šo lietotni. Vispirms to iegādājieties."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Tīkla kļūda. Lūdzu, pārbaudiet interneta savienojumu un mēģiniet vēlreiz."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Vispirms instalējiet AppGallery jaunāko versiju."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Nav interneta savienojuma. Lūdzu, pārbaudiet interneta savienojumu un mēģiniet vēlreiz."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Piesakieties ar savu HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Pirkumu vēstures pārbaudes kļūme; kļūdas kods: %s. Sazinieties ar AppGallery klientu apkalpošanas dienestu."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Jūs (%s) esat pārsniedzis maksimālo ierīču skaitu, kurās var izmantot šo lietotni. Pārslēdzieties uz citu HUAWEI ID un vēlreiz veiciet pirkumu."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Šai lietotnei ir sasniegts ierīču ierobežojums. Lūdzu, mēģiniet vēlreiz ar citu kontu."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Pirkumu vēstures pārbaudes kļūme. Mēģiniet vēlreiz."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Notiek pirkumu vēstures pārbaude... Uzgaidiet."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Iegādāties"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">Labi</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Labi"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instalēt"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Pieteikties"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Labi"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Iziet"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"Labi"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ಆ್ಯಪ್ ಸ್ಟೋರ್"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ದಯವಿಟ್ಟು ಮೊದಲು %s ಸೇವಾ ನಿಯಮಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ದಯವಿಟ್ಟು ಮೊದಲು ಲಾಗ್ ಇನ್ ಮಾಡಿ.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ಈ ಆ್ಯಪ್ ಅನ್ನು ಬಳಸಲು %1$s ಅನ್ನು ಸ್ಥಾಪಿಸಬೇಕಾಗುತ್ತದೆ. ಇದೀಗ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕೇ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ಖರೀದಿ ಇತಿಹಾಸವನ್ನು ಪರೀಕ್ಷಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ (ದೋಷ %s). ಗ್ರಾಹಕ ಸೇವೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ಈ (%s) ಖಾತೆಯನ್ನು ಬಳಸಿಕೊಂಡು ಈ ಆ್ಯಪ್ ಖರೀದಿಸಲಾಗಿಲ್ಲ. ಆ್ಯಪ್ ಖರೀದಿಸಿ ಅಥವಾ ಬೇರೊಂದು ಖಾತೆಗೆ ಬದಲಿಸಿ."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"ನೀವು ಈ ಅಪ್ಲಿಕೇಶನ್ ಖರೀದಿಸಿಲ್ಲ. ಮೊದಲು ಅದನ್ನು ಖರೀದಿಸಿ."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"ನೆಟ್‌ವರ್ಕ್ ದೋಷ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ನೆಟ್‍ವರ್ಕ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"ಮೊದಲು ಇತ್ತೀಚಿನ AppGallery ಆವೃತ್ತಿಯನ್ನು ಸ್ಥಾಪಿಸಿಕೊಳ್ಳಿ."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"ಇಂಟರ್ನೆಟ್‌ ಸಂಪರ್ಕವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ನೆಟ್‍ವರ್ಕ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"ನಿಮ್ಮ HUAWEI ID ಬಳಸಿಕೊಂಡು ಲಾಗ್ ಇನ್ ಮಾಡಿ."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"ಖರೀದಿ ಇತಿಹಾಸ, ದೋಷದ ಕೋಡ್ ಪರಿಶೀಲಿಸಲು ವಿಫಲವಾಗಿದೆ: %s. AppGallery ಗ್ರಾಹಕ ಸೇವೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ಈ ಅಪ್ಲಿಕೇಶನ್ ಜೊತೆಗೆ ಬಳಸಬಹುದಾದ ಗರಿಷ್ಠ ಸಾಧನಗಳ ಮಿತಿಯನ್ನು ನೀವು (%s) ಮೀರಿರುವಿರಿ. ಬೇರೊಂದು HUAWEI ID ಗೆ ಬದಲಿಸಿ ಮತ್ತು ಮತ್ತೊಮ್ಮೆ ಖರೀದಿಸಿ."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"ಈ ಆ್ಯಪ್‌ಗೆ ನೀವು ಸಾಧನ ಮಿತಿಯನ್ನು ತಲುಪಿದ್ದೀರಿ. ದಯವಿಟ್ಟು ಬೇರೊಂದು ಖಾತೆಯೊಂದಿಗೆ ಇನ್ನೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"ಖರೀದಿ ಇತಿಹಾಸವನ್ನು ಪರಿಶೀಲಿಸಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"ಖರೀದಿ ಇತಿಹಾಸವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ… ಸ್ವಲ್ಪ ಇರಿ."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"ಖರೀದಿಸಿ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ಸರಿ</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ಸರಿ"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ಸ್ಥಾಪಿಸಿ"</string>
+    <string name="drm_dialog_text_login" priority="translator">"ಲಾಗಿನ್"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ಸರಿ"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"ತ್ಯಜಿಸು"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ಸರಿ"</string>
+</resources>

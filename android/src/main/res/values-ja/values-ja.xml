@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"アプリストア"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"先に%sのサービス規約に同意してください。"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">先にログインしてください。</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"このアプリの使用には、%1$sのインストールが必要です。今すぐダウンロードしますか？"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">購入履歴を確認できません（エラー%s）。カスタマーサービスにお問い合わせください。</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"このアプリは、このアカウント（%s）を使用して購入されていません。アプリを購入するか、別のアカウントに切り替えてください。"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"ユーザーはこのアプリを購入していません。先に購入してください。"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"ネットワークエラー。インターネット接続を確認して、再試行してください。"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"最新のAppGalleryをインストールしてください"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"インターネットに接続されていません。インターネット接続を確認して、再試行してください。"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"HUAWEI IDでログインしてください"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"購入履歴が確認できませんでした。エラーコード：%s。AppGalleryカスタマーサービスにお問い合わせください。"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ユーザー(%s)はこのアプリで利用可能なデバイス数の上限に達しました。別のHUAWEI IDに切り替えて再購入してください"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"このアプリで利用できるデバイス数の上限に達しました。別のアカウントで再試行してください。"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"購入履歴が確認できませんでした。再試行してください。"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"購入履歴の確認中...お待ちください"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"購入"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"インストール"</string>
+    <string name="drm_dialog_text_login" priority="LT">"ログイン"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"終了"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

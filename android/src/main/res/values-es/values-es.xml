@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"La tienda de aplicaciones"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Primero acepte las condiciones del servicio de %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Inicie sesión primero.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s se debe instalar para usar esta aplicación. ¿Deseas descargarla ahora?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">No se puede consultar el historial de compras (error %s). Póngase en contacto con el servicio de atención al cliente.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Esta aplicación no se ha comprado con esta cuenta (%s). Compre la aplicación o seleccione otra cuenta."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Usted no ha comprado esta aplicación. Primero cómprela."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Error de red. Verifique la conexión a Internet e inténtelo nuevamente."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Primero, instale la versión más reciente de AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Sin conexión a Internet. Verifique la conexión a Internet e inténtelo nuevamente."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Inicie sesión con su ID de HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Error al verificar el historial de compras; código de error: %s. Póngase en contacto con el servicio de atención al cliente de AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Usted (%s) ha excedido la cantidad máxima de dispositivos que se pueden usar con esta aplicación. Seleccione otro ID de HUAWEI y vuelva a realizar la compra."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Ha alcanzado el límite de dispositivos para esta aplicación. Vuelva a intentarlo con una cuenta diferente."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Error al verificar el historial de compras. Vuelva a intentarlo."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Verificando historial de compras... Espere."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Comprar"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">Aceptar</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Aceptar"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instalar"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Iniciar sesión"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Aceptar"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Salir"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"Aceptar"</string>
+</resources>

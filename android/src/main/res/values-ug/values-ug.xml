@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ئەپ دۇكىنى"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ئىشلىتىش ئۈچۈن %s مۇلازىمەت شەرتلىرىگە قوشۇلۇڭ"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">تىزىملاپ كىرىڭ.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"بۇ ئەپنى %1$s ئارقىلىق يېڭىلاش كېرەك."</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">سودىلىق خاتىرىسى تەكشۈرۈلمىدى، مۇلازىمەت مەركىزى بىلەن ئالاقىلىشىڭ، خاتالىق كودى: %s</string>
+    <string name="drm_dialog_message_check_failed" priority="translator">"ھازىرقى ھېساباتتا (%s) بۇ ئەپ ئېلىنمىغان. ئەپنى سېتىۋېلىڭ ياكى ئەپ سېتىۋالغان ھېساباتقا ئالماشسا، ئىشلەتكىلى بولىدۇ."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"بۇ ئەپ سېتىۋېلىنمىغان، سېتىۋېلىپ ئىشلىتىڭ."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"تور بىنورمال، تورنى تەكشۈرۈپ قايتا سىناڭ."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"ئەڭ يېڭى نەشرىدىكى خۇاۋېي ئەپ بازىرىنى قاچىلاڭ"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"تور ئۇلانمىدى، تورنى تەكشۈرۈپ قايتا سىناڭ."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"ئاۋۋال خۇاۋېي ھېسابىغا كىرىڭ"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"سېتىۋېلىش خاتىرىسىنى تەكشۈرۈش مەغلۇپ بولدى، خاتالىق كودى: (%s)، خۇاۋېي ئەپ بازىرى خېرىدارلار مۇلازىمىتى بىلەن ئالاقىلىشىڭ."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ھازىرقى ھېساباتتا (%s)، بۇ ئەپنى ئىشلىتىۋاتقان ئۈسكۈنە سانى يۇقىرى چەككە يەتتى، ھېسابات ئالماشتۇرۇپ باشقىدىن سېتىۋېلىڭ."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"بۇ ئەپنى بۇ ھېسابات ئارقىلىق ئىشلەتكەن ئۈسكۈنە سانى چەككە يەتتى، ھېسابات ئالماشتۇرۇپ سېتىۋېلىڭ."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"سېتىۋېلىش خاتىرىسىنى تەكشۈرەلمىدى، ساقلاپ قايتا سىناڭ."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"سېتىۋېلىش خاتىرىسىنى تەكشۈرۈۋاتىدۇ..."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"سېتىۋېلىش"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">جەزملەش</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"بىلدىم"</string>
+    <string name="drm_dialog_text_install" priority="translator">"قاچىلاش"</string>
+    <string name="drm_dialog_text_login" priority="translator">"كىرىش"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"قوشۇلىمەن"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"چېكىنىش"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"قايتا سىناش"</string>
+</resources>

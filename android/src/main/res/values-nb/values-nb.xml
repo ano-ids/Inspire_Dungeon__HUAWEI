@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Appbutikken"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Du må godta %s-tjenestevilkårene først."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Logg på først.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s må være installert for å bruke denne appen. Laste ned nå?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Kan ikke sjekke kjøpshistorikk (feil %s). Kontakt kundeservice.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Denne appen ble ikke kjøpt med bruk av denne kontoen (%s). Kjøp appen, eller bytt til en annen konto."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Du har ikke kjøpt denne appen. Kjøp den først."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Nettverksfeil. Kontroller Internett-forbindelsen, og prøv igjen."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installer den nyeste versjonen av AppGallery først."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Ingen Internett-forbindelse. Kontroller Internett-forbindelsen, og prøv på nytt."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Logg på med din HUAWEI-ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Sjekk av kjøpshistorikk mislyktes, feilkode:%s. Vennligst kontakt AppGallery kundeservice."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Du (%s) har overgått maksimalt antall enheter som kan brukes med denne appen. Bytt til en annen HUAWEI-ID, og foreta kjøp på nytt."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Du har nådd enhetsgrensen for denne appen. Prøv igjen med en annen konto."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Sjekk av kjøpshistorikk mislyktes. Prøv igjen."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Sjekker kjøpshistorikk... Vennligst vent."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Kjøp"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installer"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Logg på"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Avslutt"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

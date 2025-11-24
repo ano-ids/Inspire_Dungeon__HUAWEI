@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ਐਪ ਸਟੋਰ"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ %s ਦੀਆਂ ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਨਾਲ ਸਹਿਮਤ ਹੋਵੋ।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਲੌਗ ਇਨ ਕਰੋ।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ਇਸ ਐਪ ਨੂੰ ਵਰਤਣ ਲਈ %1$s ਨੂੰ ਇੰਸਟਾਲ ਕਰਨਾ ਪਵੇਗਾ। ਕੀ ਹੁਣੇ ਡਾਊਨਲੋਡ ਕਰਨਾ ਹੈ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ਖਰੀਦ ਇਤਿਹਾਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ (ਤਰੁੱਟੀ %s)। ਗਾਹਕ ਸੇਵਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ਇਹ ਐਪ ਦੀ ਖਰੀਦ ਇਸ ਖਾਤੇ (%s) ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਨਹੀਂ ਕੀਤੀ ਗਈ ਸੀ। ਐਪ ਖਰੀਦੋ ਜਾਂ ਦੂਸਰੇ ਖਾਤੇ ਵਿੱਚ ਅਦਲਾ-ਬਦਲੀ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"ਤੁਸੀਂ ਇਹ ਐਪ ਨਹੀਂ ਖਰੀਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਖਰੀਦੋ।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"ਨੈੱਟਵਰਕ ਤਰੁੱਟੀ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ AppGallery ਐਪ ਦਾ ਨਵੀਨਤਮ ਸੰਸਕਰਣ ਇੰਸਟਾਲ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"ਕੋਈ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ HUAWEI ID ਨਾਲ ਲੌਗ ਇਨ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"ਖਰੀਦ ਇਤਿਹਾਸ ਨੂੰ ਦੇਖਣ ਵਿੱਚ ਅਸਫਲ, ਤਰੁੱਟੀ ਕੋਡ: %s. ਕਿਰਪਾ ਕਰਕੇ AppGallery ਗਾਹਕ ਸੇਵਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ਤੁਸੀਂ (%s) ਇਸ ਐਪ ਨਾਲ ਵਰਤੇ ਜਾ ਸਕਣ ਵਾਲੇ ਡਿਵਾਈਸਾਂ ਦੀ ਅਧਿਕਤਮ ਸੰਖਿਆ ਨੂੰ ਪਾਰ ਕਰ ਲਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕਿਸੇ ਹੋਰ HUAWEI ID \’ਤੇ ਸਵਿੱਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਖਰੀਦੋ।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"ਤੁਸੀਂ ਇਸ ਐਪ ਦੀ ਡਿਵਾਈਸ ਸੀਮਾ \'ਤੇ ਪਹੁੰਚ ਗਏ ਹੋ। ਕਿਰਪਾ ਕਰਕੇ ਕਿਸੇ ਦੂਸਰੇ ਖਾਤੇ ਨਾਲ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"ਖਰੀਦ ਇਤਿਹਾਸ ਦੇਖਣ ਵਿੱਚ ਅਸਫਲ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"ਖਰੀਦ ਇਤਿਹਾਸ ਦੇਖਿਆ ਜਾ ਰਿਹਾ ਹੈ… ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ।"</string>
+    <string name="drm_dialog_text_buy" priority="translator">"ਖਰੀਦੋ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ਠੀਕ ਹੈ</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ਠੀਕ"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ਇੰਸਟਾਲ ਕਰੋ"</string>
+    <string name="drm_dialog_text_login" priority="translator">"ਲੌਗ ਇਨ ਕਰੋ"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ਠੀਕ"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"ਛੱਡੋ"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ਠੀਕ"</string>
+</resources>

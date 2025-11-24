@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"এপ্প্‌ ষ্ট\'ৰ"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"অনুগ্ৰহ কৰি প্ৰথমে %s সেৱাৰ চৰ্তসমূহৰ লগত একমত হওক।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">অনুগ্ৰহ কৰি প্ৰথমে লগ ইন কৰক।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"এই এপ্প্‌টো ব্যৱহাৰ কৰিবলৈ %1$s ইনষ্টল কৰিব লাগিব। এতিয়া ডাউনলোড কৰিবনে?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ক্ৰয় ইতিবৃত্ত পৰীক্ষা কৰিবলৈ অক্ষম (ত্ৰুটি %s)। গ্ৰাহক সেৱাৰ সৈতে যোগাযোগ কৰক।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"এই একাউণ্টটো (%s) ব্যৱহাৰ কৰি এই এপ্প্‌টো ক্ৰয় কৰা হোৱা নাছিল৷ এপ্প্‌টো ক্ৰয় কৰক বা অন্য একাউণ্টলৈ সাল-সলনি কৰক৷"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"আপুনি এই এপ্প্‌টো ক্ৰয় কৰা নাই। অনুগ্ৰহ কৰি প্ৰথমে ইয়াক ক্ৰয় কৰক।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"নেটৱৰ্ক ত্ৰুটি। অনুগ্ৰহ কৰি আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰক আৰু পুনঃচেষ্টা কৰক।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"অনুগ্ৰহ কৰি প্ৰথমে AppGallery-ৰ শেহতীয়া সংস্কৰণটো ইনষ্টল কৰক।"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"কোনো ইণ্টাৰনেট সংযোগ নাই। অনুগ্ৰহ কৰি আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰক আৰু পুনঃচেষ্টা কৰক।"</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"অনুগ্ৰহ কৰি আপোনাৰ HUAWEI ID-ৰ সৈতে লগ ইন কৰক।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"ক্ৰয় ইতিবৃত্ত পৰীক্ষা কৰিবলৈ বিফল হৈছে, ত্ৰুটি কোড: %s. অনুগ্ৰহ কৰি AppGallery গ্ৰাহক সেৱাৰ লগত যোগাযোগ কৰক।"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"আপুনি (%s) এই এপ্প্‌ৰ সৈতে ব্যৱহাৰ কৰিব পৰা ডিভাইচৰ সৰ্বাধিক সংখ্যা অতিক্ৰম কৰিছে। অনুগ্ৰহ কৰি প্ৰথমে অন্য HUAWEI ID-লৈ সাল-সলনি কৰক আৰু পুনৰ ক্ৰয় কৰক।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"আপুনি এই এপ্প্‌টোৰ বাবে ডিভাইচৰ সীমাত উপনীত হৈছে। অনুগ্ৰহ কৰি এটা বেলেগ একাউণ্টেৰে পুনঃচেষ্টা কৰক।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"ক্ৰয় ইতিবৃত্ত পৰীক্ষা কৰিবলৈ বিফল হৈছে। অনুগ্ৰহ কৰি পুনঃচেষ্টা কৰক।"</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"ক্ৰয় ইতিবৃত্ত পৰীক্ষা কৰি আছে... অনুগ্ৰহ কৰি অপেক্ষা কৰক।"</string>
+    <string name="drm_dialog_text_buy" priority="translator">"ক্ৰয় কৰক"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ঠিক</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ঠিক"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ইনষ্টল কৰক"</string>
+    <string name="drm_dialog_text_login" priority="translator">"লগ ইন"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ঠিক"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"ত্যাগ কৰক"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ঠিক"</string>
+</resources>

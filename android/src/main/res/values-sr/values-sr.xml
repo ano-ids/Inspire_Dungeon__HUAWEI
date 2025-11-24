@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_dialog_message_check_failed" priority="translator">"Ова апликација није купљена коришћењем овог налога (%s). Купите апликацију или пребаците на други налог."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"Нисте купили ову апликацију. Прво је купите."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"Грешка на мрежи. Проверите своју интернет везу и покушајте поново."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Прво инсталирајте најновију верзију апликације АппГаллерy."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"Интернет веза не постоји. Проверите своју интернет везу и покушајте поново."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Пријавите се са својим HUAWEI ID-јем."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Провера историје куповине није успела, код грешке: %s. Обратите се корисничкој служби за апликацију АппГаллерy."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"(%s), прекорачили сте максималан број уређаја који се могу користити са овом апликацијом. Пребаците на други HUAWEI ID и поново обавите куповину."</string>
+    <string name="drm_dialog_message_over_limit_without_name">"прекорачили сте максималан број уређаја који се могу користити са овом апликацијом. Пребаците на други Huawei ID и поново обавите куповину."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"Провера историје куповине није успела. Покушајте поново."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"Провера историје куповине… Сачекајте."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"Купи"</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"У реду"</string>
+    <string name="drm_dialog_text_install" priority="translator">"Инсталирај"</string>
+    <string name="drm_dialog_text_login" priority="translator">"Пријави се"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"У реду"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"Одустани"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"У реду"</string>
+</resources>

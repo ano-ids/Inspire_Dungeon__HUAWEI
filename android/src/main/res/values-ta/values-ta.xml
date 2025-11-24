@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ஆப் ஸ்டோர்"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"முதலில் %s சேவை விதிமுறைகளை ஏற்கவும்."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">முதலில் உள்நுழையவும்.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"இந்தச் செயலியைப் பயன்படுத்த, %1$s-ஐ நிறுவ வேண்டும். இப்போதே பதிவிறக்கவா?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">வாங்குதல் வரலாற்றைச் சரிபார்க்க முடியவில்லை (பிழை %s). வாடிக்கையாளர் சேவையைத் தொடர்புகொள்ளவும்.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"இந்தக் கணக்கைப் (%s) பயன்படுத்தி இந்தச் செயலி வாங்கப்படவில்லை. செயலியை வாங்கவும் அல்லது வேறொரு கணக்கிற்கு மாறவும்."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"நீங்கள் இந்தச் செயலியை வாங்கவில்லை. இதை முதலில் வாங்கவும்."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"பிணைய பிழை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து, மீண்டும் முயலவும்."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"முதலில் AppGallery-இன் சமீபத்திய பதிப்பை நிறுவவும்."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"இணைய இணைப்பு இல்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து, மீண்டும் முயலவும்."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"உங்கள் HUAWEI ID மூலம் உள்நுழையவும்."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"வாங்கல் வரலாறு, பிழைக் குறியீட்டை சரிபார்க்க முடியவில்லை: %s. AppGallery வாடிக்கையாளர் சேவையைத் தொடர்புகொள்ளவும்."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"இந்தச் செயலியால் பயன்படுத்தக்கூடிய சாதனங்களின் அதிகபட்ச எண்ணிக்கையை (%s) கடந்துவிட்டீர்கள். வேறொரு HUAWEI ID-க்கு மாறி, மீண்டும் வாங்கவும்."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"இந்தச் செயலிக்கான சாதன வரம்பை அடைந்துவிட்டீர்கள். வேறொரு கணக்கு மூலம் மீண்டும் முயலவும்."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"வாங்கல் வரலாற்றை சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும்."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"வாங்கல் வரலாற்றை சரிபார்க்கிறது… காத்திருக்கவும்."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"வாங்கு"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">சரி</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"சரி"</string>
+    <string name="drm_dialog_text_install" priority="translator">"நிறுவு"</string>
+    <string name="drm_dialog_text_login" priority="translator">"உள்நுழை"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"சரி"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"வெளியேறு"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"சரி"</string>
+</resources>

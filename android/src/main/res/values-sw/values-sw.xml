@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Duka la programu"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Tafadhali kubaliana na sheria za huduma za %s kwanza."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Tafadhali ingia kwanza.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s linahitaji kusakinishwa ili kutumia programu hii. Pakua sasa?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Haikuweza kuangalia historia ya ununuzi (hitilafu ya %s). Wasiliana na huduma kwa wateja.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Programu hii haikununuliwa kwa kutumia akaunti hii (%s). Nunua programu au ubadili kwenye akaunti nyingine."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"Hujanunua programu hii. Tafadhali inunue kwanza."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"Hitilafu kwenye mtandao. Tafadhali kagua muunganisho wako wa Intaneti na ujaribu tena."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"Tafadhali kwanza sakinisha toleo jipya zaidi la AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"Hamna muunganisho wa mtandao. Tafadhali kagua muunganisho wako wa Intaneti na ujaribu tena."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"Tafadhali ingia ukitumia Kitambulisho cha HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"Imeshindwa kukagua historia ya ununuzi, msimbo wa hitilafu: %s. Tafadhali wasiliana na huduma kwa wateja ya AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Wewe (%s) umezidisha idadi ya juu zaidi ya vifaa vinavyoweza kutumika kwa programu hii. Tafadhali badilisha utumie Kitambulisho kingine cha HUAWEI kisha ununue tena."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Umefikia kikomo cha vifaa cha programu hii. Tafadhali jaribu tena kwa akaunti tofauti."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"Imeshindwa kukagua historia ya ununuzi. Tafadhali jaribu tena."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"Inakagua historia ya ununuzi… Tafadhali subiri."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"Nunua"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">SAWA</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"Sawa"</string>
+    <string name="drm_dialog_text_install" priority="translator">"Sakinisha"</string>
+    <string name="drm_dialog_text_login" priority="translator">"Ingia"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"Sawa"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"Ondoka"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"Sawa"</string>
+</resources>

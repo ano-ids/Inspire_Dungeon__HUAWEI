@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Prodavnica aplikacija"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Prvo se složite sa uslovima korišćenja usluge za aplikaciju %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Prvo se prijavite.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s mora biti instalirana da biste koristili ovu aplikaciju. Preuzeti sada?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Provera istorije kupovine nije moguća (greška %s). Obratite se korisničkoj službi.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Ova aplikacija nije kupljena korišćenjem ovog naloga (%s). Kupite aplikaciju ili prebacite na drugi nalog."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Niste kupili ovu aplikaciju. Prvo je kupite."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Greška na mreži. Proverite svoju internet vezu i pokušajte ponovo."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Prvo instalirajte najnoviju verziju aplikacije AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Internet veza ne postoji. Proverite svoju internet vezu i pokušajte ponovo."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Prijavite se sa svojim HUAWEI ID-jem."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Provera istorije kupovine nije uspela, kod greške: %s. Obratite se korisničkoj službi za aplikaciju AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"(%s), prekoračili ste maksimalan broj uređaja koji se mogu koristiti sa ovom aplikacijom. Prebacite na drugi HUAWEI ID i ponovo obavite kupovinu."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Dostigli ste ograničenje broja uređaja za ovu aplikaciju. Pokušajte ponovo sa drugim nalogom."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Provera istorije kupovine nije uspela. Pokušajte ponovo."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Provera istorije kupovine… Sačekajte."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Kupi"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">U REDU</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"U redu"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instaliraj"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Prijavi se"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"U redu"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Odustani"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"U redu"</string>
+</resources>

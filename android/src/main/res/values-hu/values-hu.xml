@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Az alkalmazás-áruház"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Előbb fogadja el a(z) %s szolgáltatási feltételeit."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Előbb jelentkezzen be.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$snak telepítve kell lennie az alkalmazás használatához. Letölti most?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Nem lehet ellenőrizni a vásárlási előzményeket (hibakód: %s). Vegye fel a kapcsolatot az ügyfélszolgálattal.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Ez az alkalmazás nem ezzel a fiókkal (%s) lett megvásárolva. Vásárolja meg az alkalmazást, vagy váltson más fiókra."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Ön nem vásárolta meg ezt az alkalmazást. Kérjük, előbb vásárolja meg."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Hálózati hiba. Ellenőrizze az internet kapcsolatot, és próbálja újra."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Telepítse az AppGallery legfrissebb verzióját."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Nincs internetkapcsolat. Ellenőrizze az internet kapcsolatot, és próbálja újra."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Jelentkezzen be a HUAWEI-azonosítójával."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Vásárlási előzmények lekérése sikertelen, hibakód: %s. Vegye fel a kapcsolatot az AppGallery ügyfélszolgálattal."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Ön (%s) elérte az alkalmazással használható készülékek maximális számát. Váltson át másik HUAWEI-azonosítóra, és vásárolja meg újra."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Elérte a készülékekre vonatkozó korlátot ebben az alkalmazásban. Próbálkozzon újra egy másik fiókkal."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Vásárlási előzmények lekérése sikertelen. Próbálja újra."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Vásárlási előzmények lekérése... Kérjük, várjon."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Vásárlás"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Telepítés"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Bejelentkezés"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Kilépés"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

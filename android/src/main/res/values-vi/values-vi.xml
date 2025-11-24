@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Cửa hàng ứng dụng"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Trước tiên bạn cần đồng ý với điều khoản dịch vụ của %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Trước tiên bạn cần đăng nhập.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Cần cài đặt %1$s để sử dụng ứng dụng này. Tải xuống ngay?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Không kiểm tra được lịch sử mua hàng (lỗi %s). Liên hệ bộ phận dịch vụ khách hàng.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Ứng dụng này không được mua bằng tài khoản này (%s). Mua ứng dụng hoặc chuyển sang một tài khoản khác."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Bạn chưa mua ứng dụng này. Vui lòng mua ứng dụng."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Lỗi mạng. Vui lòng kiểm tra kết nối Internet rồi thử lại."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Trước tiên vui lòng cài đặt phiên bản mới nhất của AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Không có kết nối Internet. Vui lòng kiểm tra kết nối Internet rồi thử lại."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Vui lòng đăng nhập ID HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Kiểm tra lịch sử thanh toán bị thất bại, mã lỗi: %s. Vui lòng liên hệ dịch vụ khách hàng AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Bạn (%s) đã dùng ứng dụng này trên các thiết bị với số lượng vượt quá giới hạn. Vui lòng chuyển sang ID HUAWEI khác và thực hiện lại giao dịch."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Bạn đã đạt đến giới hạn thiết bị cho ứng dụng này. Vui lòng thử lại với tài khoản khác."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Kiểm tra lịch sử giao dịch bị thất bại. Vui lòng thử lại."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Đang kiểm tra lịch sử giao dịch... Vui lòng đợi."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Mua"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Cài đặt"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Đăng nhập"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Thoát"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Το κατάστημα εφαρμογών"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Συμφωνήστε πρώτα με τους όρους χρήσης της υπηρεσίας %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Συνδεθείτε πρώτα.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s πρέπει να εγκατασταθεί για χρήση αυτής της εφαρμογής. Λήψη τώρα;"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Δεν ήταν δυνατός ο έλεγχος του ιστορικού αγορών (σφάλμα %s). Επικοινωνήστε με την υπηρεσία εξυπηρέτησης πελατών.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Δεν αγοράσατε την εφαρμογή αυτή χρησιμοποιώντας τον τρέχοντα λογαριασμό (%s). Αγοράστε την εφαρμογή ή περάστε σε κάποιον άλλο λογαριασμό."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Δεν έχετε αγοράσει αυτήν την εφαρμογή. Αγοράστε την πρώτα."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Σφάλμα δικτύου. Ελέγξτε τη σύνδεση στο Internet και προσπαθήστε ξανά."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Εγκαταστήστε την τελευταία έκδοση της υπηρεσίας AppGallery πρώτα."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Δεν υπάρχει σύνδεση στο Internet. Ελέγξτε τη σύνδεση στο Internet και προσπαθήστε ξανά."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Συνδεθείτε μέσω του HUAWEI ID σας."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Ανεπιτυχής έλεγχος ιστορικού αγοράς, κωδικός σφάλματος: %s. Επικοινωνήστε με την υπηρεσία εξυπηρέτησης πελατών της υπηρεσίας AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Έχετε (%s) υπερβεί τον μέγιστο αριθμό συσκευών που μπορούν να χρησιμοποιηθούν με αυτήν την εφαρμογή. Αλλάξτε σε ένα άλλο HUAWEI ID και αγοράστε ξανά."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Έχετε συμπληρώσει το όριο της συσκευής για αυτήν την εφαρμογή. Προσπαθήστε ξανά με διαφορετικό λογαριασμό."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Ανεπιτυχής έλεγχος ιστορικού αγοράς. Δοκιμάστε ξανά."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Έλεγχος ιστορικού αγοράς… Περιμένετε."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Αγορά"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Εγκατάσταση"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Σύνδεση"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Έξοδος"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

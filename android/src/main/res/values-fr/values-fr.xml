@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Le magasin d\'applications"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Veuillez tout d\'abord accepter les conditions d\'utilisation %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Veuillez tout d\'abord vous connecter.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s doit être installé pour utiliser cette application. Télécharger maintenant ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">La vérification de l\'historique d\'achats a échoué (erreur %s). Veuillez contacter le service clients.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Cette application n\'a pas été achetée via ce compte (%s). Ainsi, une connexion à un autre compte doit être établie ou, alternativement, l\'application doit être achetée. Acheter ?"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Vous n\'avez pas acheté cette application. Veuillez l\'acheter au préalable."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Erreur réseau. Veuillez vérifier votre connexion Internet, puis réessayez."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Veuillez installer la dernière version d\'AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Aucune connexion Internet. Veuillez vérifier les paramètres réseau, puis réessayez."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Veuillez vous connecter avec votre Compte HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"L\'historique des achats n\'a pas pu être vérifié, code d\'erreur : %s. Veuillez contacter le service clients AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Vous (%s) avez dépassé le nombre maximal d\'appareils pouvant être utilisés avec cette application. Veuillez changer de Compte HUAWEI, puis achetez à nouveau."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Vous avez atteint la limite d\'appareils pour cette application. Veuillez réessayer avec un autre compte."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"L\'historique des achats n\'a pas pu être vérifié. Veuillez réessayer."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Vérification de l\'historique des achats en cours. Veuillez patienter."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Acheter"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installer"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Se connecter"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Quitter"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

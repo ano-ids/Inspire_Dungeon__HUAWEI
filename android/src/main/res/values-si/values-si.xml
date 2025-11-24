@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"යෙදුම් ගබඩාව"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"කරුණාකර පළමුව %s සේවා නියම සඳහා එකඟ වන්න."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">පළමුව කරුණාකර ලොගින් වන්න.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"මෙම යෙදුම භාවිතා කිරීමට %1$s ස්ථාපනය කිරීමට අවශ්‍ය වනු ඇත. දැන් බාගන්න ද?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">මිලදී ගැනීම් ඉතිහාසය පරීක්ෂා කිරීමට නොහැක (දෝෂය %s). පාරිභෝගික සේවාව අමතන්න.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"මෙම යෙදුම මෙම ගිණුම භාවිතයෙන් මිලදී ගෙන නැත (%s). යෙදුම මිලදී ගන්න නැතහොත් වෙනත් ගිණුමකට මාරු වන්න."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"ඔබ මෙම යෙදුම මිලදීගෙන නැත. කරුණාකර පළමුව එය මිලදී ගන්න."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"ජාල දෝෂය. කරුණාකර ඔබගේ අන්තර්ජාල සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"කරුණාකර පළමුව AppGallery හි නවතම අනුවාදය ස්ථාපනය කරන්න."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"අන්තර්ජාල සම්බන්ධතාවය නැත. කරුණාකර ඔබගේ අන්තර්ජාල සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"කරුණාකර ඔබගේ HUAWEI ID සමග ලොගින් වන්න."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"මිලදී ගැනීම් ඉතිහාසය පරීක්ෂා කිරීමට අසමත් විය, දෝෂ කේතය: %s. කරුණාකර AppGallery පාරිභෝගික සේවය අමතන්න."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ඔබ (%s) මෙම යෙදුම සමග භාවිතා කර ඇති උපාංග උපරිම සංඛ්‍යාව ඉක්මවා ඇත. කරුණාකර වෙනත් HUAWEI ID එකකට මාරු වී නැවත මිලදී ගන්න."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"ඔබ මෙම යෙදුම සඳහා උපාංග සීමාව කරා ළඟා වී ඇත. කරුණාකර වෙනත් ගිණුමකින් නැවත උත්සාහ කරන්න."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"මිලදී ගැනීම් ඉතිහාසය පරීක්ෂා කිරීමට අසමත් විය. කරුණාකර නැවත උත්සාහ කරන්න."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"මිලදී ගැනීම් ඉතිහාසය පරීක්ෂා කරමින්... කරුණාකර රැඳී සිටින්න."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"මිලදී ගන්න"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">හරි</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"හරි"</string>
+    <string name="drm_dialog_text_install" priority="LT">"ස්ථාපනය කරන්න"</string>
+    <string name="drm_dialog_text_login" priority="LT">"ලොගින් වන්න"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"හරි"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"ඉවත් වන්න"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"හරි"</string>
+</resources>

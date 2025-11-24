@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Te toa taupānga"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Me whakaae ki ngā ture ratonga a %s i te tuatahi."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Takiuru anō i te tuatahi.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Me tāuta a %1$s hei whakamahi i tēnei āhuahira. Tikiake ināianei?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Tē taea te tirotiro te hītori hokonga (hapa %s). Whakapā atu ki te ratonga kiritaki.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Kāore i hokona tēnei taupānga mā tēnei pūkete (%s). Hokona mai te taupānga, whakawhiti rānei ki pūkete kē."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"Kāore anō kia hokona mai e koe tēnei taupānga. Me hoko mai i te tuatahi."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"Hapa whatunga. Tirohia tō tūhononga Ipurangi ka ngana anō."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"Tāutatia te putanga hōu rawa o te AppGallery i te tuatahi."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"Kāore he tūhononga Ipurangi. Tirohia tō tūhononga Ipurangi ka ngana anō."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"Takiuru me tō HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"I rahua te tirotiro hītori hoko, waehere hapa: %s. Me whakapā atu ki te ratonga kiritaki AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Kua eke i a koe (%s) te tau mōrahi o ngā pūrere ka taea te whakamahi me tēnei taupānga. Me whakawhiti ki tētahi atu HUAWEI ID me te hoko mai anō."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Kua eke i a koe te pūrere tepe mō tēnei taupānga. Me ngana anō mā tētahi kāri kē."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"I rahua te tirotiro hītori kaiutu. Me ngana anō."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"Tirotiro hītori hoko ana... Taihoa."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"Hoko"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ĀE</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ĀE"</string>
+    <string name="drm_dialog_text_install" priority="translator">"Tāuta"</string>
+    <string name="drm_dialog_text_login" priority="translator">"Takiuru"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ĀE"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"Mutu"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ĀE"</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ଆପ୍‌ ଷ୍ଟୋର୍‌"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ଦୟାକରି ପ୍ରଥମେ %s ସେବାର ସର୍ତ୍ତାବଳୀରେ ରାଜି ହୁଅନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ଦୟାକରି ପ୍ରଥମେ ଲଗ୍ ଇନ୍ କରନ୍ତୁ।</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ଏହି ଆପ୍‌ ବ୍ୟବହାର କରିବାକୁ %1$s ସଂସ୍ଥାପନ କରାଯିବା ଆବଶ୍ୟକ। ବର୍ତ୍ତମାନ ଡାଉନଲୋଡ୍ କରିବେ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">କ୍ରୟ ଇତିବୃତ୍ତି ଯାଞ୍ଚ କରିବାରେ ଅସମର୍ଥ (ତ୍ରୁଟି %s)। ଗ୍ରାହକ ସେବା ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ଏହି ଆକାଉଣ୍ଟ (%s) ବ୍ୟବହାର କରିବାକୁ ଏହି ଆପ୍‌ କ୍ରୟ କରାଯାଇନାହିଁ। ଆପ୍‌ କ୍ରୟ କିମ୍ୱା ଅନ୍ୟ ଆକାଉଣ୍ଟକୁ ସ୍ଵିଚ୍ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"ଆପଣ ଏହି ଆପ୍ କ୍ରୟ କରିନାହାଁନ୍ତି। ଦୟାକରି ଏହାକୁ ପ୍ରଥମେ କ୍ରୟ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"ନେଟୱାର୍କ୍‌ ତ୍ରୁଟି। ଦୟାକରି ଆପଣଙ୍କ ଇଣ୍ଟର୍ନେଟ୍ ସଂଯୋଜନା ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"ଦୟାକରି ପ୍ରଥମେ AppGalleryର ନବୀନତ୍ତମ ସଂସ୍କରଣ ସଂସ୍ଥାପନ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"କୌଣସି ଇଣ୍ଟର୍ନେଟ୍‌ ସଂଯୋଜନା ନାହିଁ। ଦୟାକରି ଆପଣଙ୍କ ଇଣ୍ଟର୍ନେଟ୍ ସଂଯୋଜନା ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"ଦୟାକରି ଆପଣଙ୍କ HUAWEI ID ସହ ଲଗ୍ ଇନ୍ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"କ୍ରୟ ଇତିବୃତ୍ତି, ତ୍ରୁଟି କୋଡ୍ ଯାଞ୍ଚ କରିବାକୁ ବିଫଳ ହୋଇଛି: %s. ଦୟାକରି AppGallery ଗ୍ରାହକ ସେବା ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ଆପଣ (%s) ଏହି ଆପ୍ ସହ ବ୍ୟବହାର କରାଯାଇପାରେ ଏପରି ଡିଭାଇସଗୁଡିକ ସର୍ବାଧିକ ସଂଖ୍ୟକ ଅତିକ୍ରମ ହୋଇଛି। ଦୟାକରି ଅନ୍ୟ HUAWEI ID ସ୍ଵିଚ୍ କରନ୍ତୁ ଏବଂ ପୁନଃ କ୍ରୟ କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"ଏହି ଆପ୍‌ ପାଇଁ ଧାର୍ଯ୍ୟ ଡିଭାଇସ୍ ସୀମାରେ ଆପଣ ପହଞ୍ଚି ଯାଇଛନ୍ତି। ଦୟାକରି ଭିନ୍ନ ଏକ ଆକାଉଣ୍ଟରେ ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"କ୍ରୟ ଇତିବୃତ୍ତି ଯାଞ୍ଚ କରିବାକୁ ବିଫଳ ହୋଇଛି। ଦୟାକରି ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"କ୍ରୟ ଇତିବୃତ୍ତି ଯାଞ୍ଚ ହେଉଛି… ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ।"</string>
+    <string name="drm_dialog_text_buy" priority="translator">"କ୍ରୟ କରନ୍ତୁ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ଓକେ</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ଓକେ"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ସଂସ୍ଥାପନ କରନ୍ତୁ"</string>
+    <string name="drm_dialog_text_login" priority="translator">"ଲଗ୍ ଇନ୍"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ଓକେ"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"ପରିତ୍ୟାଗ"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ଓକେ"</string>
+</resources>

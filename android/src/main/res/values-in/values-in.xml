@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Toko aplikasi"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Setujui persyaratan layanan %s terlebih dahulu."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Masuk terlebih dahulu.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s perlu dipasang untuk menggunakan aplikasi ini. Unduh sekarang?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Tidak dapat memeriksa riwayat pembelian (kesalahan %s). Hubungi layanan pelanggan.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Aplikasi ini tidak dibeli menggunakan akun ini (%s). Beli aplikasi ini atau ganti ke akun lain."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Anda belum membeli aplikasi ini. Harap beli dahulu."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Kesalahan jaringan. Harap periksa koneksi Internet Anda dan coba lagi."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Harap pasang dahulu AppGallery versi terbaru."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Tidak ada koneksi Internet. Harap periksa koneksi Internet Anda dan coba lagi."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Harap masuk dengan ID HUAWEI Anda."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Gagal memeriksa riwayat pembelian, kode kesalahan: %s. Harap hubungi layanan pelanggan AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Anda (%s) sudah melampaui jumlah perangkat paling banyak yang dapat digunakan dengan aplikasi ini. Harap beralih ke ID HUAWEI lain dan membeli lagi."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Anda telah mencapai batas perangkat untuk aplikasi ini. Coba lagi dengan akun yang berbeda."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Gagal memeriksa riwayat pembelian. Harap coba lagi."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Memeriksa riwayat pembelian... Harap tunggu."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Beli"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Pasang"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Masuk"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Keluar"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

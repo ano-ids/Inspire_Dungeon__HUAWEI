@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Апликэйшний дэлгүүрийг"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Эхлээд %s үйлчилгээний нөхцөлийг зөвшөөрнө үү."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Эхлээд нэвтэрнэ үү.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Энэ апликэйшнийг ашиглахын тулд %1$s суулгах хэрэгтэй. Одоо татах уу?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Худалдан авалтын түүхийг шалгах боломжгүй байна (алдаа %s). Харилцагчийн үйлчилгээтэй холбогдоно уу.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Энэ аппликэйшнийг энэ бүртгэлийг (%s) ашиглан худалдан аваагүй. Аппликэйшнийг худалдаж авна уу эсвэл өөр бүртгэл рүү шилжинэ үү."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"Та энэ аппликэйшнийг худалдаж аваагүй байна. Эхлээд үүнийг худалдаж авна уу."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"Сүлжээний алдаа. Интернет холболтоо шалгаад дахин оролдож үзнэ үү."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"Эхлээд AppGallery-н хамгийн сүүлийн хувилбарыг суулгана уу."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"Интернэт холболт алга. Интернет холболтоо шалгаад дахин оролдож үзнэ үү."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"HUAWEI ID-р нэвтэрнэ үү."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"Худалдан авалтын түүхийг шалгаж чадсангүй, алдааны код: %s. AppGallery-н хэрэглэгчийн тусламж үйлчилгээнд хандана уу."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">Та (%s) энэ апликэйшнд ашиглаж болох төхөөрөмжийн дээд хязгаарыг хэтрүүлсэн байна. Өөр HUAWEI ID руу шилжиж, дахин худалдан авна уу.</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Та энэ апликэйшний төхөөрөмжийн хязгаарт хүрсэн байна. Өөр бүртгэлээр дахин оролдоно уу."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"Худалдан авалтын түүхийг шалгаж чадсангүй. Дахин оролдоно уу."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"Худалдан авалтын түүхийг шалгаж байна… Хүлээнэ үү."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"Худалдан авах"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"OK"</string>
+    <string name="drm_dialog_text_install" priority="translator">"Суулгах"</string>
+    <string name="drm_dialog_text_login" priority="translator">"Нэвтрэх"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"Гарах"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"OK"</string>
+</resources>

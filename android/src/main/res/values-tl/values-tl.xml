@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Ang app store"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Sumang-ayon muna sa mga tuntunin ng serbisyo ng %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Mag-log in muna.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Kailangan ay i-install ang %1$s para magamit ang app na ito. I-download na?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Hindi natingnan ang history ng pagbili (error %s). Makipag-ugnayan sa customer service.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Hindi binili ang app na ito gamit ang account na ito (%s). Bilhin ang app o lumipat sa isa pang account."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Hindi mo nabili ang app na ito. Pakibili muna ito."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Error sa network. Pakisuri ang iyong koneksyon sa Internet at subukang muli."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Paki-install muna ang pinakabagong bersyon ng AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Walang koneksyon sa Internet. Pakisuri ang iyong koneksyon sa Internet at subukang muli."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Mangyaring mag-log in gamit ang iyong HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Hindi natingnan ang history ng pagbili, error code: %s. Mangyaring makipag-ugnayan sa customer service ng AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Lumampas ka (%s) na sa maximum na bilang ng device na maaaring gamitin sa app na ito. Mangyaring lumipat sa isa pang HUAWEI ID at bumiling muli."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Naabot mo ang limitasyon ng device para sa app na ito. Pakisubukang muli gamit ang ibang account."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Hindi natingnan ang history ng pagbili. Pakisubukang muli."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Tinitingnan ang history ng pagbili… Pakihintay."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Bilhin"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"I-install"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Mag-log in"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Umalis"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

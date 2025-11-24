@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"rakenduste pood"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Nõustuge esmalt teenuse %s teenusetingimustega."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Logige esmalt sisse.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Selle rakenduse kasutamiseks tuleb installida %1$s. Kas laadida kohe alla?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Ostuajalugu pole võimalik kontrollida (viga %s). Võtke ühendust klienditeenindusega.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Seda rakendust ei ostetud selle konto abil (%s). Ostke rakendus või lülitage teisele kontole."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Te ei ole seda rakendust ostnud. Esmalt ostke see."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Võrgutõrge. Kontrollige Internetiühendust ja proovige uuesti."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installige teenuse AppGallery viimane versioon."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Internetiühendus puudub. Kontrollige Internetiühendust ja proovige uuesti."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Logige sisse oma HUAWEI ID abil."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Ostu ajaloo kontrollimine nurjus, tõrkekood: %s. Pöörduge AppGallery klienditeeninduse poole."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Te (%s) olete ületanud selle rakendusega kasutatavate seadmete maksimaalse arvu. Lülitage teie HUAWEI ID peale ja ostke uuesti."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Olete jõudnud selle rakenduse osas seadme piirini. Proovige uuesti, kuid erineva kontoga."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Ostu ajaloo kontrollimine nurjus. Proovige uuesti."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Ostu ajaloo kontrollimine… Palun oodake."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Osta"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installi"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Logi sisse"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Lõpeta"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

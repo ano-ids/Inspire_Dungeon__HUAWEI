@@ -1,0 +1,21 @@
+apply plugin: 'java-library'
+
+[compileJava, compileTestJava]*.options*.encoding = 'UTF-8'
+sourceCompatibility = targetCompatibility = appJavaCompatibility
+
+dependencies {
+    implementation "com.badlogicgames.gdx:gdx:$gdxVersion"
+    implementation "com.badlogicgames.gdx:gdx-freetype:$gdxVersion"
+    implementation "com.badlogicgames.gdx-controllers:gdx-controllers-core:$gdxControllersVersion"
+
+    implementation "com.badlogicgames.gdx:gdx-box2d:$gdxVersion"
+   // implementation 'com.heinrichreimersoftware:material-intro:2.0.0'
+
+    //implementation "androidx.appcompat:appcompat:1.1.0"
+    //implementation "de.psdev.licensesdialog:licensesdialog:2.1.0"
+
+
+
+    //noinspection GradleDependency , later JSON versions cause crashes on old versions of android
+    implementation "org.json:json:20170516"
+}

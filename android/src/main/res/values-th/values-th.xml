@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ร้านค้าแอป"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"โปรดยอมรับ %s ข้อกำหนดการให้บริการก่อน"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">โปรดล็อกอินก่อน</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"จำเป็นต้องติดตั้ง %1$s เพื่อใช้แอปนี้ ดาวน์โหลดตอนนี้หรือไม่"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">ไม่สามารถตรวจสอบประวัติการซื้อได้ (ข้อผิดพลาด %s) โปรดติดต่อฝ่ายบริการลูกค้า</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ไม่ได้ซื้อแอปพลิเคชันนี้โดยใช้บัญชีนี้ (%s) ซื้อแอปหรือเปลี่ยนไปใช้บัญชีอื่น"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"คุณยังไม่ได้ซื้อแอปนี้ โปรดทำการซื้อแอปนี้ก่อน"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"ข้อผิดพลาดจากเครือข่าย โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและลองใหม่อีกครั้ง"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"โปรดติดตั้ง AppGallery ที่เป็นเวอร์ชันล่าสุดก่อน"</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"ไม่มีการเชื่อมต่ออินเทอร์เน็ต โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและลองใหม่อีกครั้ง"</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"โปรดล็อกอินเข้าสู่ระบบด้วย HUAWEI ID ของคุณ"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"ไม่สามารถตรวจสอบประวัติการซื้อได้ รหัสข้อผิดพลาด: %s. โปรดติดต่อฝ่ายบริการลูกค้า AppGallery"</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"คุณ (%s) ได้ใช้อุปกรณ์เกินจำนวนสูงสุดที่สามารถใช้กับแอปนี้ได้ โปรดเปลี่ยนไปใช้ HUAWEI ID อื่นและทำการซื้ออีกครั้ง"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"คุณได้ถึงขีดจำกัดอุปกรณ์สำหรับแอปนี้แล้ว โปรดลองอีกครั้งด้วยบัญชีอื่น"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"ไม่สามารถตรวจสอบประวัติการซื้อได้ โปรดลองใหม่อีกครั้ง"</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"กำลังตรวจสอบประวัติการซื้อ... โปรดรอสักครู่"</string>
+    <string name="drm_dialog_text_buy" priority="LT">"ซื้อ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ตกลง</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ตกลง"</string>
+    <string name="drm_dialog_text_install" priority="LT">"ติดตั้ง"</string>
+    <string name="drm_dialog_text_login" priority="LT">"ล็อกอิน"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ตกลง"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"ออก"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ตกลง"</string>
+</resources>

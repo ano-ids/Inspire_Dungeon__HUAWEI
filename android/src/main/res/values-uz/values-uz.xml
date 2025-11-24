@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Ilovalar doʻkoni"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Oldin %s xizmat shartlariga rozilik bering."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Avval hisobingizga kiring.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Bu ilovadan foydalanish uchun %1$s oʻrnatilishi zarur. Yuklab olasizmi?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Xaridlar tarixi tekshirilmadi (xato: %s). Mijozlarga yordam xizmatiga murojaat qiling.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Bu ilova ushbu hisob orqali sotib olinmagan (%s). Ilovani sotib oling yoki hisobni almashtiring."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Siz bu ilovani sotib olmagansiz. Avval uni sotib oling."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Tarmoq xatosi. Internet aloqasini tekshiring va qaytadan urining."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Avval AppGallery ilovasining eng oxirgi versiyasini o‘rnating."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Internet aloqasi yo‘q. Internet aloqasini tekshiring va qaytadan urining."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"HUAWEI ID bilan kiring."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Xaridlar tarixi tekshirilmadi, xatolik kodi: %s. AppGallery mijozlarga xizmat ko‘rsatish markaziga murojaat qiling."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Siz (%s) bu ilova bilan ishlatish mumkin bo‘lgan qurilmalar sonining maksimal miqdoridan oshib ketdingiz. Boshqa HUAWEI ID bilan kirib, keyin qaytadan xarid qiling."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Bu ilova uchun qurilma limitiga yetgansiz. Boshqa hisob bilan qayta urining."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Xaridlar tarixi tekshirilmadi. Qaytadan urining."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Xaridlar tarixi tekshirilmoqda… Kutib turing."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Sotib olish"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"O‘rnatish"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Kirish"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Chiqish"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

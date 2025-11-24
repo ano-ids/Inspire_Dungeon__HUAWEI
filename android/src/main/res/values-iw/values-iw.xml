@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"חנות היישומים"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ראשית, הסכם לתנאי השירות של %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ראשית היכנס.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"יש להתקין את %1$s כדי להשתמש ביישום זה. האם להוריד עכשיו?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">לא ניתן לבדוק את היסטוריית הרכישות (שגיאה %s). צור קשר עם שירות הלקוחות.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"יישום זה לא נרכש באמצעות חשבון זה (%s). רכוש את היישום או החלף לחשבון אחר."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"לא רכשת את היישום הזה. רכוש אותו תחילה."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"שגיאת רשת. בדוק את החיבור לאינטרנט ונסה שוב."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"התקן תחילה את הגרסה העדכנית ביותר של AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"אין חיבור אינטרנט. בדוק את החיבור לאינטרנט ונסה שוב."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"היכנס עם מזהה HUAWEI שלך."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"בדיקת היסטוריית הרכישות נכשלה, קוד שגיאה: %s. פנה לשירות הלקוחות של AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"אתה (\u202a%s\u202c) חרגת מהמספר המרבי של התקנים שבהם ניתן להשתמש עם היישום הזה. עבור למזהה HUAWEI אחר ובצע רכישה נוספת."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"הגעת למגבלת ההתקנים עבור יישום זה. נסה שוב עם חשבון אחר."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"בדיקת היסטוריית הרכישות נכשלה. נסה שוב."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"בודק את היסטוריית הרכישות... נא להמתין."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"רכישה"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">אישור</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"אישור"</string>
+    <string name="drm_dialog_text_install" priority="LT">"התקן"</string>
+    <string name="drm_dialog_text_login" priority="LT">"כניסה"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"אישור"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"סגור"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"אישור"</string>
+</resources>

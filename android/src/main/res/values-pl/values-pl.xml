@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"sklep z aplikacjami"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Najpierw zaakceptuj Warunki świadczenia usługi %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Najpierw zaloguj się.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Aby korzystać z tej aplikacji, należy zainstalować %1$s. Pobrać teraz?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Nie można sprawdzić historii zakupów (błąd %s). Skontaktuj się z działem obsługi klienta.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Tej aplikacji nie kupiono za pośrednictwem tego konta (%s). Kup ją lub przełącz na inne konto."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Ta aplikacja nie została przez Ciebie kupiona. Najpierw ją kup."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Błąd sieciowy. Sprawdź połączenie internetowe i spróbuj ponownie."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Zainstaluj najpierw najnowszą wersję aplikacji AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Brak połączenia z Internetem. Sprawdź połączenie internetowe i spróbuj ponownie."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Zaloguj się przez ID HUAWEI."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Nie można sprawdzić historii zakupów. Kod błędu: %s. Skontaktuj się z działem obsługi klienta AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Przekroczono maksymalną liczbę urządzeń dla użytkownika %s, na których można korzystać z tej aplikacji. Zmień ID HUAWEI i dokonaj zakupu ponownie."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Osiągnięto limit urządzeń dla tej aplikacji. Spróbuj ponownie przy użyciu innego konta."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Nie można sprawdzić historii zakupów. Spróbuj ponownie."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Sprawdzanie historii zakupów… Czekaj."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Kup"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Zainstaluj"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Zaloguj"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Zamknij"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

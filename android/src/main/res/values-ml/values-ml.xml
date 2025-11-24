@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"ആപ്പ് സ്റ്റോർ"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"ആദ്യം %s സേവന വ്യവസ്ഥകൾ സമ്മതിക്കുക."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">ആദ്യം ലോഗിൻ ചെയ്യുക.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ഈ ആപ്പ് ഉപയോഗിക്കാൻ %1$s ഇൻസ്റ്റാൾ ചെയ്യേണ്ടതുണ്ട്. ഇപ്പോൾ ഡൗൺലോഡ് ചെയ്യണോ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">വാങ്ങൽ ചരിത്രം പരിശോധിക്കാനാകുന്നില്ല (പിശക് %s). ഉപഭോക്തൃ സേവനത്തെ ബന്ധപ്പെടുക.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ഈ അക്കൗണ്ട് ഉപയോഗിച്ച് ഈ ആപ്പ് വാങ്ങിയിട്ടില്ല (%s). ആപ്പ് വാങ്ങുകയോ മറ്റൊരു അക്കൗണ്ടിലേക്ക് സ്വിച്ച് ചെയ്യുകയോ ചെയ്യുക."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"നിങ്ങൾ ഈ ആപ്പ് വാങ്ങിയിട്ടില്ല. ആദ്യം അത് വാങ്ങുക."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"നെറ്റ്‌വർക്ക് പിശക്. നിങ്ങളുടെ ഇന്‍റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"ആദ്യം ഏറ്റവും പുതിയ AppGallery പതിപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുക."</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"ഇന്‍റർനെറ്റ് കണക്ഷൻ ഇല്ല. നിങ്ങളുടെ ഇന്‍റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"നിങ്ങളുടെ HUAWEI ID ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"വാങ്ങൽ ചരിത്രം പരിശോധിക്കുന്നത് പരാജയപ്പെട്ടു, പിശക് കോഡ്: %s. ദയവായി AppGallery ഉപഭോക്തൃ സേവനത്തെ ബന്ധപ്പെടുക."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"ഈ ആപ്പിനോടൊപ്പം ഉപയോഗിക്കാവുന്ന ഉപകരണങ്ങളുടെ പരമാവധി എണ്ണം നിങ്ങൾ (%s) മറികടന്നു. മറ്റൊരു HUAWEI ID-യിലേക്ക് സ്വിച്ച് ചെയ്ത് വീണ്ടും വാങ്ങുക."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"നിങ്ങൾ ഈ ആപ്പിനുള്ള ഉപകരണ പരിധിയിലെത്തി. മറ്റൊരു അക്കൗണ്ട് ഉപയോഗിച്ച് വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"വാങ്ങൽ ചരിത്രം പരിശോധിക്കുന്നത് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"വാങ്ങൽ ചരിത്രം പരിശോധിക്കുന്നു… ദയവായി കാക്കുക."</string>
+    <string name="drm_dialog_text_buy" priority="translator">"വാങ്ങുക"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ശരി</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ശരി"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ഇൻസ്റ്റാൾ ചെയ്യുക"</string>
+    <string name="drm_dialog_text_login" priority="translator">"ലോഗിൻ ചെയ്യുക"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ശരി"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"വിടുക"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ശരി"</string>
+</resources>

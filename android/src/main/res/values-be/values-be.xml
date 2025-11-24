@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"краму праграм"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Спачатку пагадзіцеся з умовамі выкарыстання %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Спачатку ўвайдзіце.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Для выкарыстання гэтай праграмы неабходна устанавіць %1$s. Спампаваць цяпер?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Немагчыма праверыць гісторыю пакупак (памылка %s). Звярніцеся ў службу падтрымкі кліентаў.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Дадзеная праграма не была набыта з дапамогай гэтага ўліковага запісу (%s). Купіце праграму або пераключыцеся на іншы ўліковы запіс."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Вы не набылі гэты дадатак. Калі ласка, спачатку набудзьце яго."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Сеткавая памылка. Калі ласка, праверце падлучэнне да Інтэрнэту і паспрабуйце ізноў."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Калі ласка, спачатку ўсталюйце апошнюю версію AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Інтэрнэт злучэнне адсутнічае. Калі ласка, праверце падлучэнне да Інтэрнэту і паспрабуйце ізноў."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Калі ласка, увайдзіце ў свой HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Не атрымалася праверыць гісторыю пакупак, код памылкі: %s. Калі ласка, звярніцеся ў службу падтрымкі AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Вы (%s) перавысілі максімальную колькасць прылад, якія могуць быць выкарыстаны з гэтай праграмай. Калі ласка, пераключыцеся на іншы HUAWEI ID і купіце ізноў."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Вы дасягнулі максімальнай колькасці прылад для гэтай праграмы. Паўтарыце спробу з іншага ўліковага запісу."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Памылка праверыкі гісторыі пакупак. Калі ласка, паспрабуйце яшчэ раз."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Праверка гісторыі пакупак... Калі ласка, пачакайце."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Пакупка"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">ОК</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"ОК"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Усталяваць"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Увайсці"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"ОК"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Выхад"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"ОК"</string>
+</resources>

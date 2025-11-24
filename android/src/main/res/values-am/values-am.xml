@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"የመተግበሪያ መደብሩ"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"እባክዎ መጀመሪያ በ%s አገልግሎት ደንቦች ይስማሙ።"</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">እባክዎ መጀመሪያ በመለያ ይግቡ።</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"ይህን መተግበሪያ ለመጠቀም %1$s መጫን አለበት። አሁን ይውረድ?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">የግዢ ታሪክን መፈተሽ አልተቻለም (ስህተት %s)። የደንበኛ አገልግሎትን ያነጋግሩ።</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"ይህ መተግበሪያ ይህን መለያ (%s) በመጠቀም የተገዛ አይደለም። መተግበሪያውን ይግዙ ወይም ወደ ሌላ መለያ ይቀይሩ።"</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="translator">"ይህን መተግበሪያ እርስዎ አልገዙትም። እባክዎ በመጀመሪያ ይግዙት።"</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="translator">"የአውታረ መረብ ስህተት። እባክዎ የአውታረ መረብ ግኑኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።"</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="translator">"እባክዎ በመጀመሪያ የቅርብ ጊዜውን የ AppGallery ስሪት ይጫኑ።"</string>
+    <string name="drm_dialog_message_no_internet" priority="translator">"የበይነ መረብ ግኑኙነት የለም። እባክዎ የአውታረ መረብ ግኑኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።"</string>
+    <string name="drm_dialog_message_not_logged" priority="translator">"እባክዎ ወደ የእርስዎ HUAWEI መታወቂያ ይግቡ።"</string>
+    <string name="drm_dialog_message_other_errorcode" priority="translator">"የግዢ ታሪክን መፈተሽ አልተሳካም፣ የስህተት ኮድ፦ %s። እባክዎ የ AppGallery የደንበኛ አገልግሎትን ያነጋግሩ።"</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"እርስዎ (%s) በዚህ መተግበሪያ ጥቅም ላይ ሊውሉ የሚችሉትን ከፍተኛ የመሳሪያዎች ብዛት ገደብ አልፈዋል። እባክዎ ወደ ሌላ የHUAWEI መታወቂያ ይቀይሩ እና እንደገና ይግዙ።"</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="translator">"የዚህ መተግበሪያ የመሳሪያ ገደብ ላይ ደርሰዋል። እባክዎ በተለየ መለያ እንደገና ይሞክሩ።"</string>
+    <string name="drm_dialog_message_user_interrupt" priority="translator">"የግዢ ታሪክን መፈተሽ አልተሳካም። እባክዎ እንደገና ይሞክሩ።"</string>
+    <string name="drm_dialog_message_waiting" priority="translator">"የግዢ ታሪክን በመፈተሽ ላይ… እባክዎ ይጠብቁ።"</string>
+    <string name="drm_dialog_text_buy" priority="translator">"ግዛ"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">እሺ</string>
+    <string name="drm_dialog_text_hasknow" priority="translator">"ይሁን"</string>
+    <string name="drm_dialog_text_install" priority="translator">"ጫን"</string>
+    <string name="drm_dialog_text_login" priority="translator">"ግባ"</string>
+    <string name="drm_dialog_text_ok" priority="translator">"ይሁን"</string>
+    <string name="drm_dialog_text_quit" priority="translator">"አቋርጥ"</string>
+    <string name="drm_dialog_text_retry" priority="translator">"ይሁን"</string>
+</resources>

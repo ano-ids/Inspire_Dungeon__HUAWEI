@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"App store"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Du skal først acceptere vilkårene for brug af %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Log først ind.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s skal installeres for at bruge denne app. Hent nu?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Købshistorikken kan ikke kontrolleres (fejl %s). Kontakt kundeservice.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Denne app blev ikke købt ved hjælp af denne konto (%s). Køb appen, eller skift til en anden konto."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Du har ikke købt denne app. Køb den først."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Netværksfejl. Kontroller din internetforbindelse, og prøv igen."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installer først den nyeste version af AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Der er ingen internetforbindelse. Kontroller din internetforbindelse, og prøv igen."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Log på med dit HUAWEI-id."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Købshistorikken kunne ikke kontrolleres. Fejlkode: %s. Kontakt AppGallery-kundeservice."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Du har (%s) overskredet det maksimale antal enheder, som kan bruges med denne app. Skift til et andet HUAWEI-id, og køb igen."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Du har nået enhedsgrænsen for denne app. Prøv igen med en anden konto."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Købshistorikken kunne ikke kontrolleres. Prøv igen."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Kontrollerer købshistorik ... Vent."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Køb"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installer"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Log på"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Afslut"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

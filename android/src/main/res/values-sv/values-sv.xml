@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Appbutiken"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Godkänn användningsvillkoren för %s först."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Logga in först.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s måste installeras för att använda den här app. Vill du ladda ned den nu?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Kan inte kontrollera köphistoriken (fel %s). Kontakta kundtjänst.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Den här appen har inte köpts med det här kontot (%s). Köp appen eller byt till ett annat konto."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Du har inte köpt denna app. Köp den först."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Nätverksfel. Kontrollera din internetanslutning och försök igen."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installera först den senaste versionen av AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Ingen internetanslutning. Kontrollera din internetanslutning och försök igen."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Logga in med ditt HUAWEI-ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Misslyckades att kontrollera köphistorik, felkod: %s. Kontakta AppGallerys kundtjänst."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Du (%s) har överskridit det maximala antalet enheter som kan användas med denna app. Byt till ett annat HUAWEI-ID och köp igen."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Du har nått enhetsgränsen för den här appen. Försök igen med ett annat konto."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Misslyckades att kontrollera köphistorik. Försök igen."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Kontrollerar köphistorik... Vänta."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Köp"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installera"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Logga in"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Avsluta"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

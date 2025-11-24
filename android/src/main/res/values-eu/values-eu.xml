@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Aplikazio-denda"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Onartu %s zerbitzuaren baldintzak, lehenik."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Lehenik, hasi saioa.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Aplikazio hau erabiltzeko, %1$s instalatuta izan behar da. Deskargatu nahi duzu?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Ezin da egiaztatu erosketa-historia (errorea: %s). Jarri harremanetan bezeroaren zerbitzuarekin.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Aplikazioa ez da erosi kontu hau (%s) erabiliz. Erosi aplikazioa edo aldatu beste kontu batera."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Zuk ez duzu erosi aplikazio hau. Eros ezazu lehenik."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Sareko errorea. Egiaztatu Interneteko konexioa eta saiatu berriro."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Instala ezazu AppGallery aplikazioaren bertsio berriena."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Ez dago Interneteko konexiorik. Egiaztatu Interneteko konexioa eta saiatu berriro."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Hasi saioa HUAWEI IDarekin."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Ezin izan da egiaztatu erosketa-historia (errore-kodea: %s). Jarri harremanetan AppGallery-ren bezeroaren zerbitzuarekin."</string>
+    <string name="drm_dialog_message_over_limit" priority="translator">"Aplikazioarekin erabil daitezkeen gehienezko kopurua gainditu duzu (%s). Aldatu beste HUAWEI ID batera eta erosi berriz."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Iritsi zara aplikazio hau irekita edukitzeko gailu-mugara. Saiatu berriro beste kontu batekin."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Ezin izan da egiaztatu erosketa-historiarik. Saiatu berriro."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Erosketa-historia egiaztatzen... Itxaron."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Erosi"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">Ados</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Ados"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Instalatu"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Hasi saioa"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Ados"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Irten"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"Ados"</string>
+</resources>

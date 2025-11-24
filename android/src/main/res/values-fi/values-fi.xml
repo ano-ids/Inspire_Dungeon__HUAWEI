@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"Sovelluskauppa"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Hyväksy sovelluksen %s käyttöehdot ensin."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Kirjaudu ensin sisään.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s on asennettava tämän sovelluksen käyttöä varten. Ladataanko nyt?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Ostohistoriaa ei voi tarkistaa (virhe %s). Ota yhteyttä asiakaspalveluun.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Tätä sovellusta ei ole ostettu käyttämällä tiliä (%s). Osta sovellus tai vaihda toiseen tiliin."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Et ole ostanut tätä sovellusta. Osta se ensin."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Verkkovirhe. Tarkista internetyhteys ja yritä uudelleen."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Asenna AppGalleryn uusin versio ensin."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Ei Internet-yhteyttä. Tarkista internetyhteys ja yritä uudelleen."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Kirjaudu HUAWEI ID -tunnuksellasi."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Ostohistorian tarkistus epäonnistui, virhekoodi: %s. Ota yhteyttä AppGallery-asiakaspalveluun."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Olet (%s) ylittänyt enimmäismäärän laitteita, joita voidaan käyttää tällä sovelluksella. Käytä toista HUAWEI ID -tunnusta ja tee ostos uudelleen."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Olet saavuttanut tämän sovelluksen laiterajoituksen. Yritä uudelleen eri tilillä."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Ostohistorian tarkistus epäonnistui. Yritä uudelleen."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Tarkistetaan ostohistoriaa... Odota hetki."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Osta"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Asenna"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Kirjaudu"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Lopeta"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

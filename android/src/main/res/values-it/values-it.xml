@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"L\'app store"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Accetta prima i termini di servizio di %s."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Esegui prima il log in.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"%1$s deve essere installato per utilizzare questa app. Vuoi scaricarlo ora?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Impossibile controllare la cronologia degli acquisti (errore %s). Contatta il servizio clienti.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Questa app non è stata acquistata utilizzando questo account (%s). Acquista l\'app o passa ad un altro account."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Non hai acquistato l\'app. Effettua prima l\'acquisto."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Errore di rete. Verifica la connessione Internet e riprova."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Installa l\'ultima versione di AppGallery."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"Nessuna connessione Internet. Verifica la connessione Internet e riprova."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Accedi con HUAWEI ID."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Impossibile verificare la cronologia acquisti, codice errato: %s. Contatta l\'assistenza clienti AppGallery."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"(%s), hai superato il numero massimo di dispositivi da utilizzare con l\'app. Accedi con un altro HUAWEI ID ed effettua di nuovo l\'acquisto."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="translator">"Hai raggiunto il limite dispositivo per questa app. Riprova con un altro account."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Impossibile verificare la cronologia acquisti. Riprova."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Verifica cronologia acquisti..."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Acquista"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">OK</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Installa"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Accedi"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"OK"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Esci"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"OK"</string>
+</resources>

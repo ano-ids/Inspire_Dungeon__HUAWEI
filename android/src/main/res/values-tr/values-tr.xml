@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drm_appstore_name" priority="translator">"uygulama mağazası"</string>
+    <string name="drm_dialog_message_agreement" priority="translator">"Lütfen önce %s hizmet şartları içeriğini kabul edin."</string>
+    <string name="drm_dialog_message_apptouch_not_logged" priority="translator">Lütfen önce giriş yapın.</string>
+    <string name="drm_dialog_message_apptouch_notinstalled" priority="translator">"Bu uygulamayı kullanmak için %1$s yüklenmelidir. Şimdi indirilsin mi?"</string>
+    <string name="drm_dialog_message_apptouch_other_errorcode" priority="translator">Satın alma geçmişi kontrol edilemiyor (hata %s). Müşteri hizmetleri ile iletişime geçin.</string>
+    <string name="drm_dialog_message_check_failed" priority="LT">"Uygulama, bu hesap (%s) kullanılarak satın alınmadı. Uygulamayı satın alın veya başka bir hesaba geçiş yapın."</string>
+    <string name="drm_dialog_message_check_failed_without_name" priority="LT">"Bu uygulamayı satın almadınız. Lütfen önce uygulamayı satın alın."</string>
+    <string name="drm_dialog_message_get_sign_failed" priority="LT">"Ağ hatası. Lütfen İnternet bağlantınızı kontrol edin ve tekrar deneyin."</string>
+    <string name="drm_dialog_message_hiapp_not_installed" priority="LT">"Lütfen önce AppGallery\'nin son sürümünü yükleyin."</string>
+    <string name="drm_dialog_message_no_internet" priority="LT">"İnternet bağlantısı yok. Lütfen İnternet bağlantınızı kontrol edin ve tekrar deneyin."</string>
+    <string name="drm_dialog_message_not_logged" priority="LT">"Lütfen HUAWEI Kimliğinizle giriş yapın."</string>
+    <string name="drm_dialog_message_other_errorcode" priority="LT">"Satın alma geçmişi kontrol edilemedi, hata kodu: %s. Lütfen AppGallery müşteri hizmetleriyle iletişime geçin."</string>
+    <string name="drm_dialog_message_over_limit" priority="LT">"Siz (%s), bu uygulama ile kullanılabilecek cihaz sayısını aştınız. Lütfen başka bir HUAWEI Kimliği\'ne geçiş yapın ve tekrar satın alın."</string>
+    <string name="drm_dialog_message_over_limit_without_name" priority="LT">"Bu uygulama için cihaz sınırına ulaştınız. Lütfen farklı bir hesapla tekrar deneyin."</string>
+    <string name="drm_dialog_message_user_interrupt" priority="LT">"Satın alma geçmişi kontrol edilemedi. Lütfen tekrar deneyin."</string>
+    <string name="drm_dialog_message_waiting" priority="LT">"Satın alma geçmişi kontrol ediliyor... Lütfen bekleyin."</string>
+    <string name="drm_dialog_text_buy" priority="LT">"Satın Al"</string>
+    <string name="drm_dialog_text_confirm" priority="translator">Tamam</string>
+    <string name="drm_dialog_text_hasknow" priority="LT">"Tamam"</string>
+    <string name="drm_dialog_text_install" priority="LT">"Yükle"</string>
+    <string name="drm_dialog_text_login" priority="LT">"Giriş yap"</string>
+    <string name="drm_dialog_text_ok" priority="LT">"Tamam"</string>
+    <string name="drm_dialog_text_quit" priority="LT">"Çık"</string>
+    <string name="drm_dialog_text_retry" priority="LT">"TAMAM"</string>
+</resources>
